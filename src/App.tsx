@@ -3,6 +3,7 @@ import { BottomNav } from './components/BottomNav';
 import { UpdatePrompt } from './components/UpdatePrompt';
 import { SquareEnixNotice } from './components/OfficialImage';
 import { AREA_BY_ID, AREA_INDEX } from './data';
+import { countPageView, pageViewPath } from './lib/analytics';
 import { useProgress } from './lib/progress';
 import { useRoute } from './lib/router';
 import { shownLocation } from './lib/spoilers';
@@ -27,6 +28,9 @@ export default function App() {
   useEffect(() => {
     document.title = pageTitle ? `${pageTitle} · FFIX Companion` : 'FFIX Adventure Companion';
   }, [pageTitle]);
+
+  const viewPath = pageViewPath(route, (id) => AREA_BY_ID.has(id));
+  useEffect(() => countPageView(viewPath), [viewPath]);
 
   // Area pages manage their own scroll (deep links scroll to an entry).
   useEffect(() => {

@@ -6,7 +6,7 @@ A mobile-first, offline-capable completionist checklist for **Final Fantasy IX**
 
 **All four discs are complete:** 72 areas and 835 checklist entries covering treasure, hidden items, cards, key items, Active Time Events, boss steals, Mognet letters, Stiltzkin, sidequests, mini-games, Blue Magic and Chocographs. See [docs/DISC1_AUDIT.md](docs/DISC1_AUDIT.md), [docs/DISC2_CONTENT.md](docs/DISC2_CONTENT.md), [docs/DISC3_CONTENT.md](docs/DISC3_CONTENT.md) and [docs/DISC4_CONTENT.md](docs/DISC4_CONTENT.md) (all contain spoilers).
 
-Built with React, TypeScript, Vite and Tailwind CSS. It is installable as a PWA and hosted on GitHub Pages. There is no backend, no accounts and no tracking.
+Built with React, TypeScript, Vite and Tailwind CSS. It is installable as a PWA and hosted on GitHub Pages. There is no backend and there are no accounts. The live site counts page views anonymously with GoatCounter.
 
 ---
 
@@ -83,6 +83,8 @@ The workflow sets `BASE_PATH` to `/<repo>/` automatically (or `/` for a `<user>.
 ## Your progress and privacy
 
 Progress lives only in your browser’s `localStorage` on that device. Clearing site data, using private browsing, or switching browser or device will lose it, and iOS may evict storage for sites you haven’t opened in a long while. **Use Progress → Export now and then** to keep a backup file. Import checks the file before replacing anything, and keeps entries it doesn’t recognise (e.g. from a newer version).
+
+The live site counts page views with [GoatCounter](https://www.goatcounter.com), without cookies. It sends the page name, referring site and screen width, plus standard browser details. Ticks, settings and search words are never sent. It runs only on `feargalryan.com`, so local copies and forks send nothing. The code is in `src/lib/analytics.ts`.
 
 ---
 

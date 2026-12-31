@@ -97,6 +97,21 @@ export function AboutPage() {
         </ul>
       </section>
 
+      <section aria-label="Privacy">
+        <SectionHeading>Privacy</SectionHeading>
+        <div className="ff-window-quiet space-y-2 p-4 text-[13px] leading-relaxed text-ink-2">
+          <p>Your ticks, settings and searches stay on your device.</p>
+          <p>
+            The live site counts page views with{' '}
+            <a className="text-gold-2 underline" href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noreferrer">
+              GoatCounter
+            </a>
+            , without cookies. It receives the page name, the site you came from, your screen width and standard browser
+            details.
+          </p>
+        </div>
+      </section>
+
       <section aria-label="Images">
         <SectionHeading>Images</SectionHeading>
         <div className="ff-window-quiet space-y-2 p-4 text-[13px] leading-relaxed text-ink-2">

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ALL_ENTRIES, getArea } from '../data';
+import { ALL_ENTRIES, DISCS, getArea } from '../data';
 import { beforeYouLeave, laterDiscDeadlines } from '../lib/missables';
 import { isExcluded, outstandingMissables, outstandingWarnings, progressOf } from '../lib/stats';
 
@@ -79,7 +79,10 @@ describe('Before You Leave', () => {
   it('keeps later-disc deadlines out of the area warning', () => {
     const w = all(beforeYouLeave(getArea('conde-petie')!, ALL_ENTRIES, {}));
     expect(w.some((e) => e.closesOnLaterDisc)).toBe(false);
-    expect(laterDiscDeadlines(ALL_ENTRIES, {}).map((e) => e.id)).toContain('d2.conde-petie.diamond');
+    // While Disc 3 is off this is a later-disc deadline; once on, its closing area warns about it.
+    const later = laterDiscDeadlines(ALL_ENTRIES, {}).map((e) => e.id);
+    expect(later.includes('d2.conde-petie.diamond')).toBe(!DISCS[2].available);
+    expect(w.some((e) => e.id === 'd2.conde-petie.diamond')).toBe(false);
   });
 
   it('moves the Javelin deadline to the Disc 2 area before Cleyra', () => {

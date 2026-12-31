@@ -1,10 +1,10 @@
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { ALL_AREAS, ALL_ENTRIES, DISCS, ENTRY_BY_ID } from '../data';
-import { CHOCOGRAPHS } from '../data/chocographs';
+import { ALL_AREAS, ALL_ENTRIES, DISCS, ENTRY_BY_ID, WRITTEN_AREAS } from '../data';
+import { CHOCOGRAPHS, PIECES_NEEDED, type ChocographInfo } from '../data/chocographs';
 import { ALL_IMAGES, LOCATION_IMAGES, SQUARE_ENIX_NOTICE } from '../data/images';
-import { CHOCOGRAPH_SPLIT_NOTICE, chocographStatus, needsSplitNotice } from '../lib/chocographs';
+import { CHOCOGRAPH_SPLIT_NOTICE, chocographStatus, hasAbility, needsSplitNotice } from '../lib/chocographs';
 import { parseImport } from '../lib/importExport';
 import { warningPriority } from '../lib/priority';
 import { progressOf } from '../lib/stats';
@@ -35,7 +35,8 @@ describe('warning priority', () => {
 });
 
 describe('Chocographs', () => {
-  const discs = DISCS.filter((d) => d.available).map((d) => d.number);
+  const discs = DISCS.filter((d) => d.areas.length > 0).map((d) => d.number);
+  const writtenIds = () => new Set(WRITTEN_AREAS.flatMap((a) => a.entries.map((e) => e.id)));
 
   it('fails validation if a reserved treasure ID on an available disc has no entry', () => {
     const ids = new Set(ENTRY_BY_ID.keys());
@@ -45,13 +46,64 @@ describe('Chocographs', () => {
   });
 
   it('registry is consistent with the dataset', () => {
-    const issues = validateChocographs(CHOCOGRAPHS, new Set(ENTRY_BY_ID.keys()), discs).filter((i) => i.level === 'error');
+    const issues = validateChocographs(CHOCOGRAPHS, writtenIds(), discs).filter((i) => i.level === 'error');
     expect(issues).toEqual([]);
   });
 
-  it('covers all nine Disc 1 Chocographs, two pieces and the Mist Ocean set', () => {
-    const numbers = CHOCOGRAPHS.map((c) => c.number);
-    expect(numbers).toEqual([1, 2, 3, 4, 5, 6, 8, 10, 11, 'piece', 'piece', 'set']);
+  it('covers all nine Disc 1 Chocographs and two pieces', () => {
+    const numbers = CHOCOGRAPHS.filter((c) => c.digId?.startsWith('d1.')).map((c) => c.number);
+    expect(numbers).toEqual([1, 2, 3, 4, 5, 6, 8, 10, 11, 'piece', 'piece']);
+  });
+
+  it('never lists a Chocograph number twice or more pieces than exist', () => {
+    const numbered = CHOCOGRAPHS.filter((c) => c.number !== 'piece').map((c) => c.number);
+    expect(new Set(numbered).size).toBe(numbered.length);
+    expect(CHOCOGRAPHS.filter((c) => c.number === 'piece').length).toBeLessThanOrEqual(PIECES_NEEDED);
+  });
+
+  it('keeps every reserved Disc 3 treasure ID registered', () => {
+    const ids = CHOCOGRAPHS.map((c) => c.treasureId);
+    for (const slug of ['uncultivated-land', 'cold-field', 'faraway-lagoon', 'mist-ocean']) {
+      expect(ids).toContain(`d3.chocographs-disc3.${slug}-treasure`);
+    }
+  });
+
+  describe('later Choco abilities (sample registry)', () => {
+    const row = (over: Partial<ChocographInfo> & { name: string }): ChocographInfo => ({
+      number: 99,
+      treasureFromDisc: 3,
+      treasureAbility: 'Field',
+      treasureLocation: 'x',
+      reward: 'x',
+      ...over,
+    });
+    const reef = row({ name: 'R', treasureId: 'r', grants: 'Reef' });
+    const mountain = row({ name: 'M', treasureId: 'm', treasureAbility: 'Reef', grants: 'Mountain' });
+    const sea = row({ name: 'S', digId: 's-dig', digNeeds: 'Mountain', treasureId: 's', treasureAbility: 'Mountain', grants: 'Sea' });
+    const pieces = Array.from({ length: PIECES_NEEDED }, (_, i) => row({ name: `P${i}`, number: 'piece', digId: `p${i}` }));
+    const set = row({ name: 'Set', fromPieces: true, treasureId: 'set', treasureAbility: 'Sea', grants: 'Sky' });
+    const all = [reef, mountain, sea, ...pieces, set];
+
+    it('treats a later upgrade as including the earlier ones, never the reverse', () => {
+      expect(hasAbility('Field', {}, all)).toBe(true);
+      expect(hasAbility('Reef', { m: 1 }, all)).toBe(true);
+      expect(hasAbility('Mountain', { r: 1 }, all)).toBe(false);
+      expect(hasAbility('Sky', { r: 1, m: 1, s: 1 }, all)).toBe(false);
+    });
+
+    it('gates digging and treasure on any ability, naming where it comes from', () => {
+      expect(chocographStatus(sea, { r: 1 }, 3, all)).toEqual({ kind: 'not-dug', needs: 'Mountain' });
+      expect(chocographStatus(sea, { r: 1, 's-dig': 1 }, 3, all)).toEqual({ kind: 'needs-ability', ability: 'Mountain', from: 'M' });
+      expect(chocographStatus(sea, { m: 1, 's-dig': 1 }, 3, all).kind).toBe('reachable');
+    });
+
+    it('needs all six pieces, then the ability, before the assembled Chocograph is reachable', () => {
+      const dug = Object.fromEntries(pieces.map((p) => [p.digId!, 1]));
+      expect(chocographStatus(set, dug, 2, all)).toEqual({ kind: 'later-disc', disc: 3 });
+      expect(chocographStatus(set, { p0: 1, s: 1 }, 3, all)).toEqual({ kind: 'needs-pieces', dug: 1, total: 6 });
+      expect(chocographStatus(set, dug, 3, all)).toEqual({ kind: 'needs-ability', ability: 'Sea', from: 'S' });
+      expect(chocographStatus(set, { ...dug, s: 1 }, 3, all).kind).toBe('reachable');
+    });
   });
 
   it('requires Reef for the second Chocograph Piece only', () => {
@@ -70,7 +122,8 @@ describe('Chocographs', () => {
   });
 
   it('keeps the reserved Mist Ocean ID on its own row', () => {
-    const set = CHOCOGRAPHS.find((c) => c.number === 'set')!;
+    const set = CHOCOGRAPHS.find((c) => c.fromPieces)!;
+    expect(set.number).toBe(20);
     expect(set.treasureId).toBe('d3.chocographs-disc3.mist-ocean-treasure');
     expect(set.digId).toBeUndefined();
   });
@@ -141,8 +194,8 @@ describe('Chocographs', () => {
     expect(needsSplitNotice(res.state.completed, [CHOCOGRAPH_SPLIT_NOTICE])).toBe(false);
   });
 
-  it('keeps ticks on reserved later-disc treasure IDs without counting them yet', () => {
-    const reserved = 'd3.chocographs-disc3.cold-field-treasure';
+  it('keeps ticks on IDs from discs not in the app yet, without counting them', () => {
+    const reserved = 'd4.not-in-the-app-yet.some-treasure';
     expect(ENTRY_BY_ID.has(reserved)).toBe(false);
     const res = parseImport(
       JSON.stringify({ app: 'ffix-companion', version: 1, state: { completed: { [reserved]: 5 } } }),
@@ -181,9 +234,9 @@ describe('revisit windows (PSNProfiles treasure guide)', () => {
     expect(entry('d1.alexandria-vivi.jump-rope-100').missability).toBe('temporary');
   });
 
-  it('keeps Dali village pickups available but closes the Underground', () => {
+  it('keeps Dali village pickups available but closes the Underground and Observatory Mountain', () => {
     expect(entry('d1.dali.inn-potion').missability).toBe('none');
-    expect(entry('d1.dali.obs-hi-potion').missability).toBe('none');
+    expect(entry('d1.dali.obs-hi-potion').missability).toBe('permanent');
     expect(entry('d1.dali.ug-ether').missability).toBe('permanent');
   });
 

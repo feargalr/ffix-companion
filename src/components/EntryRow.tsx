@@ -54,7 +54,7 @@ export function EntryRow({ entry, done, excluded, completed, spoilersAllowed, hi
         <CheckBox checked={done} onChange={(v) => progressStore.setDone(entry.id, v)} label={entry.name} />
         <button
           type="button"
-          className="flex min-h-11 flex-1 items-center gap-2 py-1.5 pr-2 text-left"
+          className="flex min-h-11 min-w-0 flex-1 items-center gap-2 py-1.5 pr-2 text-left"
           aria-expanded={open}
           aria-controls={detailsId}
           onClick={() => setOpen((o) => !o)}
@@ -72,7 +72,7 @@ export function EntryRow({ entry, done, excluded, completed, spoilersAllowed, hi
               {entry.spot && (
                 <>
                   <span aria-hidden="true">·</span>
-                  <span className="truncate">{showArea && area ? `${area.location} · ${entry.spot}` : entry.spot}</span>
+                  <span className="min-w-0 break-words">{showArea && area ? `${area.location} · ${entry.spot}` : entry.spot}</span>
                 </>
               )}
               {entry.mandatory && <span className="ff-chip bg-panel-2/60 text-ink-2">Story</span>}

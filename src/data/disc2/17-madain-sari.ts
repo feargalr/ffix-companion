@@ -38,7 +38,7 @@ export default defineArea(
     { slug: 'tent', name: 'Tent', category: 'treasure', spot: 'Fountain plaza — bench', description: 'Behind the low wall south of the fountain, where Dagger was sitting.' },
     { slug: 'ore', name: 'Ore', category: 'treasure', spot: 'Dining room', description: 'Chest near where Zidane sits after dinner.' },
     { slug: 'phoenix-pinion', name: 'Phoenix Pinion', category: 'treasure', spot: 'Dining room', description: 'Chest near where Dagger sits.' },
-    { slug: 'kirman-coffee', name: 'Kirman Coffee (key item)', category: 'key-item', spot: 'Kitchen', description: 'Take the pot to the kitchen, then check in front of the table facing the waterfall.', caveats: ['The second of three rare coffees for the coffee sidequest.'] },
+    { slug: 'kirman-coffee', name: 'Kirman Coffee (key item)', category: 'key-item', spot: 'Kitchen', description: 'Take the pot to the kitchen, then check in front of the table facing the waterfall.', caveats: ['All three rare coffees have to reach Morrid, and he can’t be reached after Disc 3.', 'The second of three rare coffees for the coffee sidequest.'], missability: 'permanent', missableKind: 'unique', lastOpportunity: 'Late on Disc 3, before the Shimmering Island', closesWithArea: 'four-shrines', priority: 'important' },
     {
       slug: 'friendly-nymph',
       name: 'Friendly Monster: Nymph',

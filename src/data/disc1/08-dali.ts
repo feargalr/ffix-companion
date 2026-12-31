@@ -39,7 +39,7 @@ export default defineArea(
       'Dali Underground door: opening it starts Ghost/Vice random battles but gives access to three more chests. Keeping it shut keeps the area encounter-free.',
       'Black Waltz 2 never targets Dagger. If she is the only one left standing, it puts her to sleep and the game is over, so keep the others alive.',
       'After Black Waltz 2, pick "Rest at the inn" to get another chance to explore Dali before boarding.',
-      'Revisits (PSNProfiles treasure guide): the village pickups stay available on every disc and Observatory Mountain’s until Disc 3. The Underground’s chests are Disc 1 only.',
+      'Revisits (PSNProfiles treasure guide): the village pickups stay available on every disc and Observatory Mountain’s until Disc 3. The Underground’s chests are Disc 1 only. One Steam guide disagrees and says the village closes late in the game.',
     ],
   },
   {
@@ -188,7 +188,10 @@ export default defineArea(
       spot: 'Windmill, ground floor',
       description: 'Field icon behind the central crankshaft/pillar.',
       reward: 'Stellazzio coin (redeemable much later)',
-      caveats: ['Stellazzio coins are part of a long-running sidequest. Trading them in comes much later.'],
+      caveats: [
+        'Stellazzio coins are part of a long-running sidequest. Trading them in comes much later.',
+        'One Steam guide says Dali can’t be visited late in the game. Jegged and GameFAQs say no Stellazzio coin can be missed, but there’s no reason to wait.',
+      ],
       missability: 'none',
     },
     // ---- Underground
@@ -287,7 +290,10 @@ export default defineArea(
       category: 'treasure',
       spot: 'Observatory Mountain — base (as Steiner)',
       description: 'Chest partly hidden by a barrel/cart in the foreground at the bottom of the path.',
-      missability: 'none',
+      missability: 'permanent',
+      missableKind: 'pickup',
+      lastOpportunity: 'Late on Disc 3, before the Shimmering Island',
+      closesWithArea: 'four-shrines',
     },
     {
       slug: 'obs-gil-135',
@@ -295,7 +301,10 @@ export default defineArea(
       category: 'hidden-item',
       spot: 'Observatory Mountain — base (as Steiner)',
       description: 'By the fence/rock in the north-east (back-right) corner.',
-      missability: 'none',
+      missability: 'permanent',
+      missableKind: 'pickup',
+      lastOpportunity: 'Late on Disc 3, before the Shimmering Island',
+      closesWithArea: 'four-shrines',
     },
     {
       slug: 'steal-bw2-steepled-hat',

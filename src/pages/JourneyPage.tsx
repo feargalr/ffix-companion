@@ -161,15 +161,18 @@ export function JourneyPage() {
         <div className="mt-2">
           <ProgressBar pct={discProgress.pct} label={`${disc.title} completion`} />
         </div>
-        <p className="mt-2 text-[12px] text-ink-3">
-          {DISCS.filter((d) => !d.available)
-            .map((d) => d.title)
-            .join(', ')}{' '}
-          aren’t in the app yet. Your progress is saved on this device and carries over when they’re added.
-        </p>
+        <p className="mt-2 text-[12px] text-ink-3">{comingDiscsNote()}</p>
       </div>
     </div>
   );
+}
+
+function comingDiscsNote() {
+  const coming = DISCS.filter((d) => !d.available).map((d) => d.title);
+  const saved = 'Your progress is saved on this device';
+  if (!coming.length) return `${saved}.`;
+  const [verb, pronoun] = coming.length === 1 ? ['isn’t', 'it’s'] : ['aren’t', 'they’re'];
+  return `${coming.join(', ')} ${verb} in the app yet. ${saved} and carries over when ${pronoun} added.`;
 }
 
 function Stat({ label, value, warn }: { label: string; value: number; warn?: boolean }) {

@@ -33,6 +33,10 @@ export default defineArea(
       spot: 'Burmecian Arch (North Gate, east edge)',
       description: 'Chest at the "other" Burmecian arch on the eastern edge of the basin.',
       sources: ['jegged', 'gamefaqs-bover', 'gamefaqs-vinheim', 'steam-guide'],
+      missability: 'permanent',
+      missableKind: 'pickup',
+      lastOpportunity: 'Late on Disc 3, before the Shimmering Island',
+      closesWithArea: 'four-shrines',
     },
     {
       slug: 'arch-tent',
@@ -41,6 +45,10 @@ export default defineArea(
       spot: 'Burmecian Arch (North Gate, east edge)',
       description: 'Second chest at the same arch.',
       sources: ['jegged', 'gamefaqs-bover', 'steam-guide'],
+      missability: 'permanent',
+      missableKind: 'pickup',
+      lastOpportunity: 'Late on Disc 3, before the Shimmering Island',
+      closesWithArea: 'four-shrines',
     },
     // Chocograph treasures. The Chocographs themselves are dug up in
     // Chocobo's Forest (see Lindblum Kingdom).

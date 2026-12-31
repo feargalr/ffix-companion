@@ -4,7 +4,7 @@ A mobile-first, offline-capable completionist checklist for **Final Fantasy IX**
 
 > *"I'm here in the story. What can I collect or do, and what should I finish before I leave?"*
 
-**Discs 1 and 2 are complete:** 36 areas and 451 checklist entries covering treasure, hidden items, cards, key items, Active Time Events, boss steals, Mognet letters, Stiltzkin, sidequests, mini-games, Blue Magic and Chocographs. See [docs/DISC1_AUDIT.md](docs/DISC1_AUDIT.md) and [docs/DISC2_CONTENT.md](docs/DISC2_CONTENT.md). The data model is ready for Discs 3–4.
+**Discs 1, 2 and 3 are complete:** 61 areas and 754 checklist entries covering treasure, hidden items, cards, key items, Active Time Events, boss steals, Mognet letters, Stiltzkin, sidequests, mini-games, Blue Magic and Chocographs. See [docs/DISC1_AUDIT.md](docs/DISC1_AUDIT.md), [docs/DISC2_CONTENT.md](docs/DISC2_CONTENT.md) and [docs/DISC3_CONTENT.md](docs/DISC3_CONTENT.md) (all contain spoilers). The data model is ready for Disc 4.
 
 Built with React, TypeScript, Vite and Tailwind CSS. It is installable as a PWA and hosted on GitHub Pages. There is no backend, no accounts and no tracking.
 
@@ -148,7 +148,7 @@ docs/                    Content verification report and generated status
      ],
    );
    ```
-3. **Register the disc** in `src/data/disc3/index.ts`, import it in `src/data/index.ts`, and set `available: true`.
+3. **Register the disc** in `src/data/disc3/index.ts`, import it in `src/data/index.ts`, and set `available: true` when it’s ready to ship. Until then the disc is validated and tested but hidden.
    **Reserved IDs:** if `src/data/chocographs.ts` reserves a treasure ID on that disc (e.g. `d3.chocographs-disc3.cold-field-treasure`), you must create an area with exactly that area id and an entry with exactly that slug. `npm run validate` fails until you do.
 4. Run `npm run report`, fix any validation errors, then append the new IDs to the shipped-ID fixture:
 
@@ -161,14 +161,14 @@ docs/                    Content verification report and generated status
 ### Rules for entries
 - **IDs are permanent.** Progress is keyed by ID. Fix a typo in `name`, never in `slug`. The test suite fails if a shipped ID disappears.
 - **Missability**: use `permanent` only when a source names a closing story point. Use `unconfirmed` when nobody says. Set `missableKind` to say *what* is lost (`unique`, `pickup`, `steal`, `event`, `opportunity`).
-- **Closing elsewhere**: if an entry closes when you leave a *later* area, set `closesWithArea: '<that-area-id>'` (e.g. Ice Cavern treasure closes with `dali`). For deadlines on a disc that isn’t in the app yet, set `closesOnLaterDisc: true`.
+- **Closing elsewhere**: if an entry closes when you leave a *later* area, set `closesWithArea: '<that-area-id>'` (e.g. Ice Cavern treasure closes with `dali`). This works across discs: while the closing area’s disc is switched off, the app shows a later-disc deadline instead. If the closing area hasn’t been written at all, set `closesOnLaterDisc: true`.
 - **Mutually exclusive** options share an `exclusiveGroup`. **Prerequisites** go in `requires` (entry IDs, built with `ref(disc, areaId, slug)`).
 - **Forced story beats** that you still want listed get `mandatory: true`. They are never counted as missable.
 - **Spoilers**: set `spoilerLevel` (1 = mild, 2 = plot) and put spoiler text in `spoilerText`, which stays folded.
 - **Sources and verification**: list the sources you actually checked. Use `verification: 'single-source'` if only one confirms it, and put any disagreement in `caveats`.
 - **Priority**: set `priority` when the consequence is bigger or smaller than the category suggests (e.g. a scene with no item that unlocks a later ATE is `critical`). Otherwise it is derived in `src/lib/priority.ts`.
 - **ATEs**: set `ateTrigger` (`selectable`, `automatic`, or `automatic-conditional` for scenes that play by themselves only if their prerequisites were met).
-- **Chocographs**: each needs `chocograph: { number, role: 'dig' | 'treasure' }`. Register the pair in `src/data/chocographs.ts`. Treasures reachable only on a later disc use a *reserved* ID there (e.g. `d3.chocographs-disc3.cold-field-treasure`). When that disc is added, create the entry with exactly that ID so existing ticks carry over.
+- **Chocographs**: each needs `chocograph: { number, role: 'dig' | 'treasure' }`. Register the pair in `src/data/chocographs.ts`, with `grants` if the treasure teaches Choco an ability and `digNeeds` if digging needs one. Treasures reachable only on a later disc use a *reserved* ID there (e.g. `d3.chocographs-disc3.cold-field-treasure`). When that disc is added, create the entry with exactly that ID so existing ticks carry over.
 - **Moving an entry** to another area after it shipped: keep its `id` and set `legacyId: true`.
 - **Images** (optional): only official material permitted by Square Enix’s FFIX conditions. Register each file in `src/data/images.ts` (source URL, modification) and reference it with `image: { imageId, alt }` on an area or entry. The UI never depends on images.
 
@@ -180,6 +180,7 @@ Facts were cross-checked against:
 - [Jegged.com — walkthrough](https://jegged.com/Games/Final-Fantasy-IX/) and [missables](https://jegged.com/Games/Final-Fantasy-IX/Tips-and-Tricks/Missable-Items-and-Events.html)
 - [GameFAQs — bover_87’s guide & Missable Item Walkthrough](https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/71891/missable-item-walkthrough)
 - [GameFAQs — vinheim’s guide](https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953)
+- [GameFAQs](https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs) — Shotgunnova’s and A I e x’s guides (Disc 3)
 - [GameFAQs — Fishy071’s Chocobo guide](https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/42402) and [Red Scarlet’s Chocograph guide](https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/10330)
 - [Steam Community — FFIX 100% Achievement Guide (lylat & ponkberry)](https://steamcommunity.com/sharedfiles/filedetails/?id=665159772) and [ATE guide (karinms)](https://steamcommunity.com/sharedfiles/filedetails/?id=665189459)
 

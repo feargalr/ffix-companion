@@ -1,0 +1,98 @@
+import { defineArea } from '../define';
+import { BEFORE_TERRA, END_OF_DISC, PICKUP } from './common';
+
+const PIT = 'black-mage-village-return';
+const SANDPIT = 'Before entering the desert sandpit';
+
+export default defineArea(
+  {
+    id: 'world-ship',
+    disc: 3,
+    order: 8,
+    location: 'World Map',
+    visit: 'By Ship',
+    chapter: 'Setting Sail',
+    optional: true,
+    summary:
+      'The Blue Narciss can land on almost any beach. This is the moment to deliver a Kupo Nut, visit a far-off shop early, teach Quina six spells and catch more frogs.',
+    party: 'Any four — press the menu prompt aboard ship and talk to Cid to change',
+    partyIds: ['zidane', 'vivi', 'garnet', 'steiner', 'freya', 'quina', 'eiko', 'amarant'],
+    spoilerLevel: 1,
+    departure: {
+      trigger: 'Entering the calm sandpit in the desert, after Black Mage Village',
+      consequence: 'You can’t travel freely again until you’ve finished two dungeons. One of Steiner’s swords is gone from the shops by then.',
+    },
+    tips: [
+      'Land only where the coast is a sandy beach.',
+      'Bring Quina for this stretch. LV5 Death in particular makes the next dungeon much easier.',
+      'If you caught an Oglop on the mountain path, Conde Petie is still open to trade it.',
+      'The friendly Yan lives on an island you can already reach, but won’t deal with you until you’ve met all the others.',
+    ],
+  },
+  { missability: 'none', sources: PICKUP },
+  [
+    {
+      slug: 'mythril-sword',
+      name: 'Buy a Mythril Sword (Steiner: Armor Break)',
+      category: 'equipment',
+      spot: 'Esto Gaza — shop',
+      description: 'Land on the Lost Continent’s southern beach and go west. This is the last shop to sell it, and the stock changes before your next visit.',
+      reward: 'Mythril Sword',
+      missability: 'permanent',
+      missableKind: 'opportunity',
+      priority: 'critical',
+      rewardUniqueness: 'limited',
+      closesWithArea: PIT,
+      lastOpportunity: SANDPIT,
+      caveats: ['Skip it if Steiner has already mastered Armor Break. Shotgunnova and Vinheim both give this deadline, and Jegged’s later stock list no longer includes the sword.', 'Jegged’s end-of-disc list says a Moogle in Oeilvert sells it too. No other stock list shows that, so don’t rely on it.'],
+      sources: ['gamefaqs-shotgunnova', 'gamefaqs-vinheim', 'jegged'],
+    },
+    {
+      slug: 'esto-gaza-wing-edge',
+      name: 'Wing Edge',
+      category: 'hidden-item',
+      spot: 'Esto Gaza — behind the shop counter',
+      description: 'Walk around the right side of the counter and search.',
+      missability: 'permanent',
+      missableKind: 'pickup',
+      closesWithArea: END_OF_DISC,
+      lastOpportunity: BEFORE_TERRA,
+      caveats: ['Also here on your next visit if you miss it now.'],
+      sources: ['jegged', 'gamefaqs-shotgunnova', 'gamefaqs-aiex', 'steam-guide'],
+    },
+    {
+      slug: 'kupo-nut-extension',
+      name: 'Deliver a Kupo Nut (Extension)',
+      category: 'sidequest',
+      spot: 'Gizamaluke’s Grotto — Moguta',
+      description: 'Take Moguta the nut from Suzuna or Kupo. The first delivery on each disc has a better reward than the rest.',
+      reward: 'Extension',
+      missability: 'permanent',
+      missableKind: 'opportunity',
+      rewardUniqueness: 'replaceable',
+      closesWithArea: END_OF_DISC,
+      lastOpportunity: BEFORE_TERRA,
+      caveats: ['If you have no nut yet, the one from Oeilvert can earn this instead. Moguta’s later rewards on this disc are random: a Tent, Phoenix Pinion or Ether.'],
+      sources: ['jegged', 'gamefaqs-shotgunnova', 'gamefaqs-vinheim'],
+    },
+    { slug: 'thief-gloves', name: 'Buy Thief Gloves at auction', category: 'equipment', spot: 'Treno — Auction House', description: 'On offer once you have the ship. They teach Zidane Master Thief, which raises the odds of rare steals.', reward: 'Thief Gloves', priority: 'important', caveats: ['Expect to pay around 20,000 Gil.'], sources: ['jegged', 'gamefaqs-shotgunnova', 'gamefaqs-vinheim'] },
+    { slug: 'promist-ring', name: 'Buy a Promist Ring at auction', category: 'equipment', spot: 'Treno — Auction House', description: 'Also new. The Desert Palace has one for free, so buy this only if you want a second.', reward: 'Promist Ring', sources: ['jegged', 'gamefaqs-shotgunnova', 'gamefaqs-vinheim'] },
+    {
+      slug: 'frog-catching-6',
+      name: 'Frog catching: three ponds',
+      category: 'sidequest',
+      spot: 'Qu’s Marshes — Mist Continent, Outer Continent and Lanar Island',
+      description: 'All three ponds have refilled. The third is on a small island south-west of the Forgotten Continent. Leave a breeding pair and any Golden Frog.',
+      reward: '33 frogs: Bistro Fork · 45 frogs: Battle Boots',
+      caveats: ['Lanar Island’s marsh is one of the best places to keep coming back to.'],
+      sources: ['jegged', 'gamefaqs-shotgunnova'],
+    },
+    // ---- Blue Magic
+    { slug: 'blu-lv5-death', name: 'Blue Magic: LV5 Death (eat Whale Zombie)', category: 'blue-magic', spot: 'Beaches — Lost Continent and eastern Outer Continent', description: 'Defeats enemies whose level divides by five. That covers nearly everything in the Desert Palace.', spoilerLevel: 1, priority: 'important', sources: ['jegged', 'gamefaqs-shotgunnova', 'gamefaqs-vinheim'] },
+    { slug: 'blu-lv4-holy', name: 'Blue Magic: LV4 Holy (eat Feather Circle)', category: 'blue-magic', spot: 'Lost Continent — Mitmakis Ice Field', description: 'Feather Circles roam the snow near the southern beach. Don’t attack the friendly one, which talks to you.', spoilerLevel: 1, caveats: ['Amdusias in Treno and Torama in the Desert Palace teach it too.'], sources: ['jegged', 'gamefaqs-shotgunnova'] },
+    { slug: 'blu-roulette', name: 'Blue Magic: Roulette (eat Zombie)', category: 'blue-magic', spot: 'Iifa Tree — roots near the entrance', description: 'Knocks out one random target, friend or foe. Reach the tree on foot from Madain Sari.', spoilerLevel: 1, caveats: ['Ghosts around Treno teach it too, according to Shotgunnova.'], sources: ['jegged', 'gamefaqs-shotgunnova', 'gamefaqs-vinheim'] },
+    { slug: 'blu-bad-breath', name: 'Blue Magic: Bad Breath (eat Anemone)', category: 'blue-magic', spot: 'Lanar Island — marsh', description: 'Inflicts several ailments on one enemy.', spoilerLevel: 1, caveats: ['Worm Hydras in Mount Gulug are another chance.'], sources: ['jegged', 'gamefaqs-shotgunnova', 'gamefaqs-vinheim'] },
+    { slug: 'blu-earth-shake', name: 'Blue Magic: Earth Shake (eat Adamantoise)', category: 'blue-magic', spot: 'Lanar Island', description: 'Earth damage to every enemy.', spoilerLevel: 1, sources: ['jegged', 'gamefaqs-shotgunnova', 'gamefaqs-vinheim'] },
+    { slug: 'blu-auto-life-gimme-cat', name: 'Blue Magic: Auto-Life, if you missed it (eat Gimme Cat)', category: 'blue-magic', spot: 'Lanar Island — grassland', description: 'Only if Quina doesn’t know it yet. Wait for the cat to take its attack stance, or it answers with Comet.', spoilerLevel: 1, sources: ['jegged', 'gamefaqs-shotgunnova'] },
+  ],
+);

@@ -54,6 +54,8 @@ export type SourceId =
   | 'jegged-missables'
   | 'gamefaqs-bover'
   | 'gamefaqs-vinheim'
+  | 'gamefaqs-shotgunnova'
+  | 'gamefaqs-aiex'
   | 'gamefaqs-chocobo-fishy'
   | 'gamefaqs-chocograph-redscarlet'
   | 'steam-guide'

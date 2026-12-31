@@ -157,7 +157,7 @@ export function AreaPage({ areaId, entryId }: { areaId: string; entryId?: string
                 <a className="text-gold-2 underline" href={href({ name: 'progress' })}>
                   Chocograph log
                 </a>{' '}
-                shows every Chocograph you can dig up on Disc 1, including treasures you can’t reach yet.
+                shows every Chocograph in the app so far, including treasures you can’t reach yet.
               </p>
             </div>
           )}

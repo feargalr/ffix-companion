@@ -83,7 +83,7 @@ Per-area section links are in `src/data/sources.ts` (`AREA_SECTIONS`).
   - Monev’s nut before collecting Moonte’s, and Moonte’s before Fossil Roo.
   - Suzuna’s nut can’t be delivered on Disc 2, because Moguta is on the other continent.
 - **Disc 2’s fixed Kupo Nut reward.** bover_87’s Kupo Nut page says the Disc 2 Elixir is only available after Cleyra. So the Elixir is attached to the delivery of Monev’s nut, and the earlier delivery is “random item”.
-- **Cross-disc deadlines.** The Conde Petie Diamond, the four coloured stones and the Moonstone stay available until the end of Disc 3 (GameFAQs, PSNProfiles). They are flagged as later-disc deadlines, which appear under “Deadlines ahead” on the Progress screen rather than as Disc 2 warnings.
+- **Cross-disc deadlines.** The Conde Petie Diamond, the four coloured stones and the Moonstone stay available until the end of Disc 3 (GameFAQs, PSNProfiles). They close with Disc 3’s `four-shrines` area. While Disc 3 is switched off they appear under “Deadlines ahead” on the Progress screen.
 - **Cleyra’s Trunk** chests close at the settlement’s point of no return, so they appear in the settlement’s Before You Leave list. The trunk page explains this.
 - **Treno-arch treasures not included.** PSNProfiles lists “Treno Archway” chests (3,206 Gil and two Elixirs) for Discs 1–3. Vinheim places them at a gate near the Evil Forest that is reached with the Chocobo’s Mountain ability, which comes much later, so they belong with later content.
 - **Party portraits.** Official art for Eiko and Amarant was added from the same official FFIX character page, under the same conditions as the other portraits.

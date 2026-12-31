@@ -80,6 +80,8 @@ export const SOURCE_SHORT: Record<SourceId, string> = {
   'jegged-missables': 'Jegged (missables)',
   'gamefaqs-bover': 'GameFAQs (bover_87)',
   'gamefaqs-vinheim': 'GameFAQs (vinheim)',
+  'gamefaqs-shotgunnova': 'GameFAQs (Shotgunnova)',
+  'gamefaqs-aiex': 'GameFAQs (A I e x)',
   'gamefaqs-chocobo-fishy': 'GameFAQs (Fishy071)',
   'gamefaqs-chocograph-redscarlet': 'GameFAQs (Red Scarlet)',
   'steam-guide': 'Steam guide',

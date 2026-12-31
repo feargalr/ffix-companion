@@ -28,6 +28,10 @@ export default defineArea(
       category: 'treasure',
       spot: 'Gate area — south-west',
       description: 'Chest in the south-west part of the gate area, near the worker “fixing” the gate. A good racket for Dagger.',
+      missability: 'permanent',
+      missableKind: 'pickup',
+      lastOpportunity: 'Late on Disc 3, before the Shimmering Island',
+      closesWithArea: 'four-shrines',
     },
     {
       slug: 'potion',
@@ -35,6 +39,10 @@ export default defineArea(
       category: 'treasure',
       spot: 'Bohden Station',
       description: 'Chest in the south-west near the station, close to the Moogle.',
+      missability: 'permanent',
+      missableKind: 'pickup',
+      lastOpportunity: 'Late on Disc 3, before the Shimmering Island',
+      closesWithArea: 'four-shrines',
     },
     {
       slug: 'grimo-letter',

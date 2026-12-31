@@ -41,6 +41,10 @@ export default defineArea(
       spot: 'Melda Arch (North Gate)',
       description: 'Chest on the right-hand side, beyond the fence by the gate.',
       locationDetails: 'Head west from the forest exit and look for the stone arch.',
+      missability: 'permanent',
+      missableKind: 'pickup',
+      lastOpportunity: 'Late on Disc 3, before the Shimmering Island',
+      closesWithArea: 'four-shrines',
     },
     {
       slug: 'melda-arch-potion',
@@ -49,6 +53,10 @@ export default defineArea(
       spot: 'Melda Arch (North Gate)',
       description: 'Second chest beside the first one, near the fence.',
       caveats: ['A voice behind the gate sells Potions. Examine the gate, listen, then call out.'],
+      missability: 'permanent',
+      missableKind: 'pickup',
+      lastOpportunity: 'Late on Disc 3, before the Shimmering Island',
+      closesWithArea: 'four-shrines',
     },
     {
       slug: 'ragtime-mouse',

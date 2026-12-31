@@ -2,7 +2,6 @@ import { defineArea, ref } from '../define';
 import { ATE, PICKUP, STEAL, STORY } from './common';
 
 const A = 'conde-petie-mountain-path';
-const STONES = 'Before the end of Disc 3 (PSNProfiles: Discs 2 and 3 only)';
 
 export default defineArea(
   {
@@ -20,7 +19,7 @@ export default defineArea(
     departure: {
       trigger: 'Leaving the mountain path onto the plains',
       consequence:
-        'Stiltzkin’s 666-Gil deal is gone. The stones and Moonstone stay until the end of Disc 3, but GameFAQs and Steam both flag this Moonstone as missable.',
+        'Stiltzkin’s 666-Gil deal is gone. The stones and Moonstone stay until late on Disc 3, but GameFAQs and Steam both flag this Moonstone as missable.',
     },
     ateGuide: [{ kind: 'note', text: 'After the ceremony, answer “Why don’t you guys get married, too?” to unlock “Nuptial Joy”.' }],
     tips: [
@@ -45,10 +44,10 @@ export default defineArea(
       lastOpportunity: 'The dialogue choice after the ceremony',
       sources: ATE,
     },
-    { slug: 'remedy', name: 'Remedy', category: 'treasure', spot: 'First screen — up the vine', description: 'Climb the vine near the cliff where the newcomer was hanging.' },
-    { slug: 'blue-stone', name: 'Blue Stone (key item)', category: 'key-item', spot: 'First screen — high ledge', description: 'Follow the root the other way from the Remedy to a strange dispenser.', missability: 'permanent', missableKind: 'opportunity', priority: 'optional', lastOpportunity: STONES, closesOnLaterDisc: true },
-    { slug: 'tent-1', name: 'Tent', category: 'treasure', spot: 'Second screen — up the root', description: 'Take the lower level to the next screen, climb the root and follow the platform.' },
-    { slug: 'red-stone', name: 'Red Stone (key item)', category: 'key-item', spot: 'Second screen — dispenser', description: 'In the dispenser past the Tent.', missability: 'permanent', missableKind: 'opportunity', priority: 'optional', lastOpportunity: STONES, closesOnLaterDisc: true },
+    { slug: 'remedy', name: 'Remedy', category: 'treasure', spot: 'First screen — up the vine', description: 'Climb the vine near the cliff where the newcomer was hanging.', missability: 'permanent', missableKind: 'pickup', lastOpportunity: 'Late on Disc 3, before the Shimmering Island', closesWithArea: 'four-shrines' },
+    { slug: 'blue-stone', name: 'Blue Stone (key item)', category: 'key-item', spot: 'First screen — high ledge', description: 'Follow the root the other way from the Remedy to a strange dispenser.', priority: 'optional', missability: 'permanent', missableKind: 'opportunity', lastOpportunity: 'Late on Disc 3, before the Shimmering Island', closesWithArea: 'four-shrines' },
+    { slug: 'tent-1', name: 'Tent', category: 'treasure', spot: 'Second screen — up the root', description: 'Take the lower level to the next screen, climb the root and follow the platform.', missability: 'permanent', missableKind: 'pickup', lastOpportunity: 'Late on Disc 3, before the Shimmering Island', closesWithArea: 'four-shrines' },
+    { slug: 'red-stone', name: 'Red Stone (key item)', category: 'key-item', spot: 'Second screen — dispenser', description: 'In the dispenser past the Tent.', priority: 'optional', missability: 'permanent', missableKind: 'opportunity', lastOpportunity: 'Late on Disc 3, before the Shimmering Island', closesWithArea: 'four-shrines' },
     {
       slug: 'stiltzkin-666',
       name: "Stiltzkin's deal (666 Gil)",
@@ -93,9 +92,9 @@ export default defineArea(
       lastOpportunity: 'Before Hilgigars is defeated',
       sources: STEAL,
     },
-    { slug: 'yellow-stone', name: 'Yellow Stone (key item)', category: 'key-item', spot: 'After the boss', description: 'In the dispenser right after the boss fight.', missability: 'permanent', missableKind: 'opportunity', priority: 'optional', lastOpportunity: STONES, closesOnLaterDisc: true },
-    { slug: 'green-stone', name: 'Green Stone (key item)', category: 'key-item', spot: 'South-eastern fork', description: 'At the fork, take the south-eastern path.', missability: 'permanent', missableKind: 'opportunity', priority: 'optional', lastOpportunity: STONES, closesOnLaterDisc: true },
-    { slug: 'ether', name: 'Ether', category: 'treasure', spot: 'South-eastern fork', description: 'Next to the Green Stone statue.' },
+    { slug: 'yellow-stone', name: 'Yellow Stone (key item)', category: 'key-item', spot: 'After the boss', description: 'In the dispenser right after the boss fight.', priority: 'optional', missability: 'permanent', missableKind: 'opportunity', lastOpportunity: 'Late on Disc 3, before the Shimmering Island', closesWithArea: 'four-shrines' },
+    { slug: 'green-stone', name: 'Green Stone (key item)', category: 'key-item', spot: 'South-eastern fork', description: 'At the fork, take the south-eastern path.', priority: 'optional', missability: 'permanent', missableKind: 'opportunity', lastOpportunity: 'Late on Disc 3, before the Shimmering Island', closesWithArea: 'four-shrines' },
+    { slug: 'ether', name: 'Ether', category: 'treasure', spot: 'South-eastern fork', description: 'Next to the Green Stone statue.', missability: 'permanent', missableKind: 'pickup', lastOpportunity: 'Late on Disc 3, before the Shimmering Island', closesWithArea: 'four-shrines' },
     {
       slug: 'moonstone',
       name: 'Moonstone (four stones)',
@@ -104,14 +103,14 @@ export default defineArea(
       description: 'Place the Blue, Red, Yellow and Green Stones in the large statue.',
       reward: 'Moonstone',
       requires: [ref(2, A, 'blue-stone'), ref(2, A, 'red-stone'), ref(2, A, 'yellow-stone'), ref(2, A, 'green-stone')],
-      missability: 'permanent',
-      missableKind: 'unique',
       rewardUniqueness: 'limited',
       priority: 'critical',
-      lastOpportunity: STONES,
-      closesOnLaterDisc: true,
       caveats: ['Moonstones are strictly limited and one is needed for a later sidequest (Steam guide, Jegged).'],
       sources: ['gamefaqs-bover', 'gamefaqs-vinheim', 'psnprofiles-treasure', 'jegged-missables'],
+      missability: 'permanent',
+      missableKind: 'unique',
+      lastOpportunity: 'Late on Disc 3, before the Shimmering Island',
+      closesWithArea: 'four-shrines',
     },
     {
       slug: 'friendly-yeti',

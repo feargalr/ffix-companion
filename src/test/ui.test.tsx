@@ -3,6 +3,7 @@ import userEvent from '@testing-library/user-event';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { progressStore, STORAGE_KEY } from '../lib/progress';
 import App from '../App';
+import { DISCS } from '../data';
 
 vi.mock('virtual:pwa-register/react', () => ({
   useRegisterSW: () => ({
@@ -94,7 +95,7 @@ describe('app', () => {
   it('marks optional recruits in the party portraits', async () => {
     render(<App />);
     await go('#/area/burmecia');
-    expect(screen.getByRole('img', { name: 'Quina (if recruited)' })).toBeInTheDocument();
+    expect(screen.getByRole('img', { name: 'Quina (optional)' })).toBeInTheDocument();
     expect(screen.getByRole('img', { name: 'Freya' })).toBeInTheDocument();
   });
 
@@ -125,7 +126,9 @@ describe('app', () => {
     await user.click(screen.getByRole('button', { name: 'Disc 2' }));
     expect(screen.getByRole('button', { name: 'Disc 2' })).toHaveAttribute('aria-pressed', 'true');
     expect(screen.getAllByText("Cleyra's Trunk").length).toBeGreaterThan(0);
-    expect(screen.getByRole('button', { name: /Disc 3/ })).toBeDisabled();
+    for (const d of DISCS.filter((x) => !x.available)) {
+      expect(screen.getByRole('button', { name: new RegExp(d.title) })).toBeDisabled();
+    }
   });
 
   it('shows party portraits and the Square Enix notice', async () => {

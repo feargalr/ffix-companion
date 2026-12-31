@@ -24,8 +24,8 @@ export function ChocographLog({ state }: { state: ProgressState }) {
     <div className="ff-window-quiet overflow-hidden">
       <SplitNotice state={state} />
       <p className="px-4 pt-3 text-[12px] text-ink-3">
-        {dug}/{diggable.length} dug up · {found}/{findable.length} treasures found. Digging happens in Chocobo’s
-        Forest; treasures are on the world map.
+        {dug}/{diggable.length} dug up · {found}/{findable.length} treasures found. Dig in Hot &amp; Cold
+        areas such as Chocobo’s Forest; treasures are on the world map.
       </p>
       <div className="grid grid-cols-[1fr_auto_auto] items-center gap-x-1 px-2 pt-2 pb-1 text-[10px] font-semibold tracking-wider text-ink-3 uppercase">
         <span className="pl-2">Chocograph</span>
@@ -110,7 +110,9 @@ function statusText(s: ReturnType<typeof chocographStatus>, ability: string) {
     case 'not-dug':
       return s.needs ? `Needs ${s.needs} before it can turn up` : 'Not dug up yet';
     case 'needs-ability':
-      return `Needs ${s.ability} (Healing Shore treasure)`;
+      return `Needs ${s.ability}${s.from ? ` (${s.from} treasure)` : ''}`;
+    case 'needs-pieces':
+      return `${s.dug} of ${s.total} Chocograph Pieces found`;
     case 'later-disc':
       return `Treasure reachable from Disc ${s.disc}${ability !== 'Field' ? ` (needs ${ability})` : ''}`;
     case 'reachable':

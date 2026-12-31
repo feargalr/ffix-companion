@@ -32,6 +32,10 @@ export default defineArea(
       category: 'treasure',
       spot: 'Summit Station — rest area',
       description: 'Chest in the south-west corner of the rest area inside the station.',
+      missability: 'permanent',
+      missableKind: 'pickup',
+      lastOpportunity: 'Late on Disc 3, before the Shimmering Island',
+      closesWithArea: 'four-shrines',
     },
     {
       slug: 'nazna-letter',
@@ -129,6 +133,10 @@ export default defineArea(
       category: 'treasure',
       spot: 'South Gate — past the broken bridge',
       description: 'Take the right fork, jump the broken part of the bridge via the field icon, then follow the path down to the chest.',
+      missability: 'permanent',
+      missableKind: 'pickup',
+      lastOpportunity: 'Late on Disc 3, before the Shimmering Island',
+      closesWithArea: 'four-shrines',
     },
   ],
 );

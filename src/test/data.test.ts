@@ -1,12 +1,14 @@
 import { describe, expect, it } from 'vitest';
-import { ALL_AREAS, ALL_ENTRIES, DISCS } from '../data';
+import { ALL_AREAS, ALL_ENTRIES, DISCS, WRITTEN_AREAS, releasedAreas } from '../data';
+import { disc3Areas } from '../data/disc3';
 import { validateData } from '../lib/validate';
+import { AREA_SECTIONS } from '../data/sources';
 import shippedIds from './fixtures/shipped-ids.json';
 import type { Area } from '../types/game';
 
 describe('game data', () => {
   it('passes validation with no errors', () => {
-    const errors = validateData(ALL_AREAS).filter((i) => i.level === 'error');
+    const errors = validateData(WRITTEN_AREAS).filter((i) => i.level === 'error');
     expect(errors).toEqual([]);
   });
 
@@ -121,5 +123,55 @@ describe('validator', () => {
     const a = base();
     a.entries[0].exclusiveGroup = 'solo';
     expect(validateData([a]).some((i) => i.message.includes('at least two'))).toBe(true);
+  });
+});
+
+describe('Disc 3 (written, not switched on)', () => {
+  const entries = disc3Areas.flatMap((a) => a.entries);
+  const find = (id: string) => entries.find((e) => e.id === id)!;
+  const turnedOn = releasedAreas(DISCS.map((d) => (d.number === 3 ? { ...d, available: true } : d)));
+
+  it('has 25 areas in order, from the return to Alexandria to Pandemonium', () => {
+    expect(disc3Areas).toHaveLength(25);
+    expect(disc3Areas.map((a) => a.order)).toEqual(disc3Areas.map((_, i) => i + 1));
+    expect(disc3Areas[0].id).toBe('alexandria-vivi-return');
+    expect(disc3Areas.at(-1)!.id).toBe('pandemonium');
+  });
+
+  it('stays out of the app until the disc is switched on', () => {
+    const disc = DISCS.find((d) => d.number === 3)!;
+    expect(ALL_AREAS.some((a) => a.disc === 3)).toBe(disc.available);
+  });
+
+  it('turns earlier entries that close on Disc 3 into real deadlines once it is on', () => {
+    const ids = ['d2.conde-petie.diamond', 'd2.conde-petie-mountain-path.moonstone', 'd1.lindblum-kingdom.moccha-coffee', 'd2.madain-sari.kirman-coffee'];
+    const on = turnedOn.flatMap((a) => a.entries);
+    const off = releasedAreas(DISCS.map((d) => (d.number === 3 ? { ...d, available: false } : d))).flatMap((a) => a.entries);
+    for (const id of ids) {
+      expect(on.find((e) => e.id === id)).toMatchObject({ closesWithArea: 'four-shrines' });
+      expect(off.find((e) => e.id === id)).toMatchObject({ closesOnLaterDisc: true, closesWithArea: undefined });
+    }
+  });
+
+  it('has 31 ATE entries, with one pair that can’t both be seen', () => {
+    const ates = entries.filter((e) => e.category === 'ate');
+    expect(ates).toHaveLength(31);
+    const groups = ates.filter((e) => e.exclusiveGroup).map((e) => e.exclusiveGroup);
+    expect(groups).toHaveLength(2);
+    expect(new Set(groups).size).toBe(1);
+  });
+
+  it('has Stiltzkin’s fifth, sixth and seventh deals and the four coins', () => {
+    for (const id of ['d3.alexandria-vivi-return.stiltzkin-777', 'd3.oeilvert.stiltzkin-888', 'd3.bran-bal.stiltzkin-2222']) {
+      expect(find(id).lastOpportunity).toBeTruthy();
+    }
+    expect(entries.filter((e) => /Stellazzio coin/.test(e.name)).map((e) => e.name.split(' ')[0]).sort()).toEqual(['Aquarius', 'Capricorn', 'Leo', 'Sagittarius']);
+  });
+
+  it('names the guide section behind every source it cites', () => {
+    const missing = disc3Areas.flatMap((a) =>
+      [...new Set(a.entries.flatMap((e) => e.sources))].filter((s) => !AREA_SECTIONS[a.id]?.[s]).map((s) => `${a.id}: ${s}`),
+    );
+    expect(missing).toEqual([]);
   });
 });

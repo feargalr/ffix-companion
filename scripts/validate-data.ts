@@ -4,20 +4,21 @@
  * Pass --report to also write docs/content-status.md.
  */
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
-import { ALL_AREAS, ALL_ENTRIES, DISCS } from '../src/data/index';
+import { ALL_AREAS, DISCS, WRITTEN_AREAS } from '../src/data/index';
 import { CHOCOGRAPHS } from '../src/data/chocographs';
 import { ALL_IMAGES, LOCATION_IMAGES } from '../src/data/images';
 import { AREA_SECTIONS, SOURCES } from '../src/data/sources';
 import { summarise, validateChocographs, validateData, validateImageRefs } from '../src/lib/validate';
 
 const issues = [
-  ...validateData(ALL_AREAS),
+  // Discs that are written but not switched on are checked too.
+  ...validateData(WRITTEN_AREAS),
   ...validateChocographs(
     CHOCOGRAPHS,
-    new Set(ALL_ENTRIES.map((e) => e.id)),
-    DISCS.filter((d) => d.available).map((d) => d.number),
+    new Set(WRITTEN_AREAS.flatMap((a) => a.entries.map((e) => e.id))),
+    DISCS.filter((d) => d.areas.length > 0).map((d) => d.number),
   ),
-  ...validateImageRefs(ALL_AREAS, new Set(Object.keys(LOCATION_IMAGES))),
+  ...validateImageRefs(WRITTEN_AREAS, new Set(Object.keys(LOCATION_IMAGES))),
   ...ALL_IMAGES.filter((img) => !existsSync(`public/${img.file}`)).map((img) => ({
     level: 'error' as const,
     where: `image ${img.file}`,
@@ -81,7 +82,7 @@ if (process.argv.includes('--report')) {
 
   // Machine-readable evidence, one file per disc: every entry with the sections actually read.
   mkdirSync('docs/evidence', { recursive: true });
-  for (const disc of DISCS.filter((d) => d.available)) {
+  for (const disc of DISCS.filter((d) => d.areas.length > 0)) {
     const evidence = {
       generatedBy: 'npm run report',
       disc: disc.number,

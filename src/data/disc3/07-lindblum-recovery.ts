@@ -40,7 +40,7 @@ export default defineArea(
       'Dragoo’s shop has new armour, and now sells ordinary items too.',
     ],
   },
-  { missability: 'unconfirmed', missableKind: 'pickup', lastOpportunity: LATER, sources: [...PICKUP, 'gamefaqs-aiex'] },
+  { missability: 'unconfirmed', missableKind: 'pickup', lastOpportunity: LATER, caveats: ['Lindblum stays open to the end of the game, but no guide lists this on a later visit.'], sources: [...PICKUP, 'gamefaqs-aiex'] },
   [
     // ---- ATEs
     {

@@ -1,0 +1,2728 @@
+{
+  "generatedBy": "npm run report",
+  "disc": 4,
+  "sources": {
+    "jegged": {
+      "id": "jegged",
+      "title": "Final Fantasy IX Walkthrough",
+      "author": "Jegged.com",
+      "url": "https://jegged.com/Games/Final-Fantasy-IX/",
+      "note": "Area-by-area walkthrough used to locate treasure, ATEs and boss steals."
+    },
+    "jegged-missables": {
+      "id": "jegged-missables",
+      "title": "Missable Items and Events",
+      "author": "Jegged.com",
+      "url": "https://jegged.com/Games/Final-Fantasy-IX/Tips-and-Tricks/Missable-Items-and-Events.html",
+      "note": "One-time areas, Stiltzkin stops and other missables."
+    },
+    "gamefaqs-bover": {
+      "id": "gamefaqs-bover",
+      "title": "Final Fantasy IX Guide & Walkthrough (incl. Missable Item Walkthrough)",
+      "author": "bover_87 on GameFAQs",
+      "url": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/71891/missable-item-walkthrough",
+      "note": "Used to check missable deadlines, ATE prerequisites, Mognet, Kupo Nuts, Stellazzio and Chocographs."
+    },
+    "gamefaqs-vinheim": {
+      "id": "gamefaqs-vinheim",
+      "title": "Final Fantasy IX Guide and Walkthrough",
+      "author": "vinheim on GameFAQs",
+      "url": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953",
+      "note": "Fourth independent walkthrough. Its per-area item lists were compared with every Disc 1 area."
+    },
+    "gamefaqs-shotgunnova": {
+      "id": "gamefaqs-shotgunnova",
+      "title": "Final Fantasy IX FAQ/Walkthrough",
+      "author": "Shotgunnova on GameFAQs",
+      "url": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs",
+      "note": "Used from Disc 3 onwards for pickups, steals, ATE triggers and what closes at the end of the disc. Vinheim credits this guide for some help, so the two are not fully independent."
+    },
+    "gamefaqs-aiex": {
+      "id": "gamefaqs-aiex",
+      "title": "Final Fantasy IX Guide and Walkthrough",
+      "author": "A I e x on GameFAQs",
+      "url": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs",
+      "note": "Used from Disc 3 onwards as a further check on pickups, shops and boss steals. It does not cover Chocographs."
+    },
+    "gamefaqs-chocobo-fishy": {
+      "id": "gamefaqs-chocobo-fishy",
+      "title": "Chocobo-Related Sidequests Guide",
+      "author": "Fishy071 on GameFAQs",
+      "url": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/42402",
+      "note": "Chocograph dig sites, treasure locations, abilities and rewards, by disc."
+    },
+    "gamefaqs-chocograph-redscarlet": {
+      "id": "gamefaqs-chocograph-redscarlet",
+      "title": "Chocograph Locations in Chronological Order",
+      "author": "Red Scarlet on GameFAQs",
+      "url": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/10330",
+      "note": "Second Chocograph source: dig order and treasure contents."
+    },
+    "steam-guide": {
+      "id": "steam-guide",
+      "title": "FINAL FANTASY IX 100% Achievement Guide",
+      "author": "lylat & ponkberry on Steam Community",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772",
+      "note": "Cross-check for pickup lists and ATE names. Achievement goals are not used as Switch objectives."
+    },
+    "steam-ate-guide": {
+      "id": "steam-ate-guide",
+      "title": "Active Time Events (ATEs)",
+      "author": "karinms on Steam Community",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=665189459",
+      "note": "Dedicated ATE list with trigger conditions; bold entries are forced scenes."
+    },
+    "psnprofiles-treasure": {
+      "id": "psnprofiles-treasure",
+      "title": "Rank S Treasure Hunter Guide",
+      "author": "ARB1992 on PSNProfiles",
+      "url": "https://psnprofiles.com/guide/8130-final-fantasy-ix-rank-s-treasure-hunter-guide",
+      "note": "Lists every pickup by the discs on which it can be collected. Used for revisit windows."
+    },
+    "ff-wiki": {
+      "id": "ff-wiki",
+      "title": "Chocograph",
+      "author": "Final Fantasy Wiki (Fandom)",
+      "url": "https://finalfantasy.fandom.com/wiki/Chocograph",
+      "note": "Chocograph list and Chocograph Piece requirements."
+    },
+    "caves-of-narshe": {
+      "id": "caves-of-narshe",
+      "title": "The \"Nero Brothers\" Sidequest",
+      "author": "Caves of Narshe",
+      "url": "https://www.cavesofnarshe.com/ff9/nero-brothers.php",
+      "note": "Story points and visit count for the Disc 4 Nero family quest."
+    },
+    "gamer-guides": {
+      "id": "gamer-guides",
+      "title": "Nero Family Side Quest",
+      "author": "Gamer Guides",
+      "url": "https://www.gamerguides.com/final-fantasy-ix/guide/side-quests/misc-side-quests/nero-family-side-quest",
+      "note": "Cross-check for the Nero family quest."
+    },
+    "game8": {
+      "id": "game8",
+      "title": "Nero Family Side Quest Walkthrough",
+      "author": "Game8",
+      "url": "https://game8.co/games/Final-Fantasy-IX/archives/281018",
+      "note": "Cross-check for the Nero family quest."
+    }
+  },
+  "entries": [
+    {
+      "id": "d4.black-mage-village-final.pisces-stellazzio",
+      "name": "Pisces (Stellazzio coin)",
+      "area": "black-mage-village-final",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": "important",
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/41-Black-Mage-Village-and-Side-Quests.html"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Memoria: Invincible)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; shops SH52–SH54)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        },
+        {
+          "source": "gamefaqs-aiex",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 4: Black Mage Village)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.black-mage-village-final.bracer",
+      "name": "Synthesise a Bracer (Amarant: Power Throw)",
+      "area": "black-mage-village-final",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; shops SH52–SH54)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        },
+        {
+          "source": "gamefaqs-aiex",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 4: Black Mage Village)"
+        }
+      ],
+      "notes": [
+        "No Disc 4 shop list includes the Venetia Shield. If you didn’t keep one, try Kumool’s shop in Ipsen’s Castle, which sold it on Disc 3. Nobody confirms it still does."
+      ]
+    },
+    {
+      "id": "d4.black-mage-village-final.duel-claws",
+      "name": "Synthesise Duel Claws (Amarant)",
+      "area": "black-mage-village-final",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; shops SH52–SH54)"
+        },
+        {
+          "source": "gamefaqs-aiex",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 4: Black Mage Village)"
+        }
+      ],
+      "notes": [
+        "Shops no longer sell Tiger Fangs, so you need a pair from Disc 3.",
+        "A later boss carries Duel Claws, but only as a very rare steal."
+      ]
+    },
+    {
+      "id": "d4.black-mage-village-final.thief-hat",
+      "name": "Buy a Thief Hat (Zidane: Mug)",
+      "area": "black-mage-village-final",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; shops SH52–SH54)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        },
+        {
+          "source": "gamefaqs-aiex",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 4: Black Mage Village)"
+        }
+      ],
+      "notes": [
+        "The Survival Vest and Chimera Armlet teach Mug too."
+      ]
+    },
+    {
+      "id": "d4.black-mage-village-final.sirens-flute",
+      "name": "Buy a Siren’s Flute (Eiko: Full-Life)",
+      "area": "black-mage-village-final",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; shops SH52–SH54)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        },
+        {
+          "source": "gamefaqs-aiex",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 4: Black Mage Village)"
+        }
+      ],
+      "notes": [
+        "The Light Robe teaches Full-Life too.",
+        "A later boss has one as an uncommon steal."
+      ]
+    },
+    {
+      "id": "d4.alexandria-final.stiltzkin-5555",
+      "name": "Stiltzkin’s deal (5,555 Gil)",
+      "area": "alexandria-final",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": "important",
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Stiltzkin.html"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Alexandria & Quan's Dwelling Cleanup)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; STZK, HLPM)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        }
+      ],
+      "notes": [
+        "This is one of only four Moonstones in the game."
+      ]
+    },
+    {
+      "id": "d4.alexandria-final.stiltzkin-ribbon",
+      "name": "Ribbon: thank-you gift from Stiltzkin",
+      "area": "alexandria-final",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": "important",
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Stiltzkin.html"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Alexandria & Quan's Dwelling Cleanup)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; STZK, HLPM)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.alexandria-final.kupo-letter",
+      "name": "Mognet: take Kupo’s letter to Atla",
+      "area": "alexandria-final",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Stiltzkin.html"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Alexandria & Quan's Dwelling Cleanup)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; STZK, HLPM)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        }
+      ],
+      "notes": [
+        "It doesn’t matter how many earlier letters you delivered.",
+        "Steam’s guide says you can start on Disc 3 if you delivered enough letters, and Vinheim hints at it too. Jegged and Shotgunnova say it only works on Disc 4."
+      ]
+    },
+    {
+      "id": "d4.treno-final.stella-coins-12",
+      "name": "Hand Stella all twelve coins",
+      "area": "treno-final",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": "important",
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Stellazzio.html (+ Excalibur, Treno Auction House, Knight’s House)"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Stellazzio Sidequest, Excalibur and Treasure Hunter Rank S)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; STZC, THSH, KHFC, EXCL, SH55)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.treno-final.ophiuchus-stellazzio",
+      "name": "The last Stellazzio coin",
+      "area": "treno-final",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": "important",
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Stellazzio.html (+ Excalibur, Treno Auction House, Knight’s House)"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Stellazzio Sidequest, Excalibur and Treasure Hunter Rank S)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; STZC, THSH, KHFC, EXCL, SH55)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.treno-final.hammer",
+      "name": "Hand Stella the last coin (Hammer)",
+      "area": "treno-final",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": "important",
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Stellazzio.html (+ Excalibur, Treno Auction House, Knight’s House)"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Stellazzio Sidequest, Excalibur and Treasure Hunter Rank S)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; STZC, THSH, KHFC, EXCL, SH55)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.treno-final.behemoth",
+      "name": "Weapon Shop monster: Behemoth",
+      "area": "treno-final",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Stellazzio.html (+ Excalibur, Treno Auction House, Knight’s House)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; STZC, THSH, KHFC, EXCL, SH55)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.treno-final.magical-fingertip",
+      "name": "Win the Magical Fingertip at auction",
+      "area": "treno-final",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Stellazzio.html (+ Excalibur, Treno Auction House, Knight’s House)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; STZC, THSH, KHFC, EXCL, SH55)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        }
+      ],
+      "notes": [
+        "The Rat Tail and Griffin’s Heart go to the Adventurer and the Mirror to the Nobleman, both outside the Synthesis Shop. The Artifact goes to the Scholar inside.",
+        "It never appears before Disc 4. Steam’s guide says you must also have spoken to the old man in Daguerreo first."
+      ]
+    },
+    {
+      "id": "d4.treno-final.excalibur",
+      "name": "Excalibur (Steiner)",
+      "area": "treno-final",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": "important",
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Stellazzio.html (+ Excalibur, Treno Auction House, Knight’s House)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; STZC, THSH, KHFC, EXCL, SH55)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Stellazzio Sidequest, Excalibur and Treasure Hunter Rank S)"
+        }
+      ],
+      "notes": [
+        "Ragnarok is stronger, so this is mainly for the skill."
+      ]
+    },
+    {
+      "id": "d4.treno-final.ultima-sword",
+      "name": "Buy an Ultima Sword (Steiner: Stock Break)",
+      "area": "treno-final",
+      "verification": "single-source",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; STZC, THSH, KHFC, EXCL, SH55)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        }
+      ],
+      "notes": [
+        "A later boss has one as an uncommon steal."
+      ]
+    },
+    {
+      "id": "d4.treno-final.auction-ribbon",
+      "name": "Buy a Ribbon at auction",
+      "area": "treno-final",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Stellazzio.html (+ Excalibur, Treno Auction House, Knight’s House)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; STZC, THSH, KHFC, EXCL, SH55)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.mognet-central.atla-letter",
+      "name": "Mognet: Kupo’s letter to Atla",
+      "area": "mognet-central",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Mognet-Central.html"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Mognet Central Sidequest)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; HLPM)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.mognet-central.mogryo-letter",
+      "name": "Mognet: Atla’s letter to Mogryo",
+      "area": "mognet-central",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Mognet-Central.html"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Mognet Central Sidequest)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; HLPM)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.mognet-central.kumool-letter",
+      "name": "Mognet: Mogryo’s letter to Kumool",
+      "area": "mognet-central",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Mognet-Central.html"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Mognet Central Sidequest)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; HLPM)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        }
+      ],
+      "notes": [
+        "A good time to look for anything you left in the castle."
+      ]
+    },
+    {
+      "id": "d4.mognet-central.mois-letter",
+      "name": "Mognet: Kumool’s letter to Mois",
+      "area": "mognet-central",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Mognet-Central.html"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Mognet Central Sidequest)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; HLPM)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.mognet-central.noggy-letter",
+      "name": "Mognet: Mois’s letter to Noggy",
+      "area": "mognet-central",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Mognet-Central.html"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Mognet Central Sidequest)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; HLPM)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.mognet-central.kupo-final-letter",
+      "name": "Mognet: Noggy’s letter to Kupo",
+      "area": "mognet-central",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Mognet-Central.html"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Mognet Central Sidequest)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; HLPM)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.mognet-central.superslick",
+      "name": "Superslick (key item)",
+      "area": "mognet-central",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Mognet-Central.html"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Mognet Central Sidequest)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; HLPM)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.mognet-central.crack-mognet-central",
+      "name": "Mountain crack: Mognet Central",
+      "area": "mognet-central",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Mognet-Central.html"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Mognet Central Sidequest)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; HLPM)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        }
+      ],
+      "notes": [
+        "One of the five cracks you need for the Chocobo quests."
+      ]
+    },
+    {
+      "id": "d4.mognet-central.protect-ring",
+      "name": "Repair Mognet Central (Protect Ring)",
+      "area": "mognet-central",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": "important",
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Mognet-Central.html"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Mognet Central Sidequest)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; HLPM)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.world-final.kupo-nut-aloha",
+      "name": "Deliver a Kupo Nut (Aloha T-Shirt)",
+      "area": "world-final",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/41-Black-Mage-Village-and-Side-Quests.html (+ Kupo Nuts, Ragtime Mouse)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, RGTM, KPNT, FAQ)"
+        }
+      ],
+      "notes": [
+        "You can only carry one nut at a time, so use one left over from Disc 3 if you have it."
+      ]
+    },
+    {
+      "id": "d4.world-final.ragtime-finish",
+      "name": "Finish the Ragtime Mouse quiz (Protect Ring)",
+      "area": "world-final",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": "important",
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/41-Black-Mage-Village-and-Side-Quests.html (+ Kupo Nuts, Ragtime Mouse)"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Friendly Monsters and Ragtime Blues; Cracking the Code)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, RGTM, KPNT, FAQ)"
+        }
+      ],
+      "notes": [
+        "If he won’t appear, try a forest on another continent.",
+        "True: the forest near South Gate, friendly Mus, eight years of cable cars, Mist engines, the bigger castle, round-the-clock air cabs, the members-only café, and beating Ragtimer.",
+        "False: the year of the war, the play’s author, the shipyard, the Fossil Roo route, the meaning of Prima Vista, the lucky bird, the single desert, and the goblin village.",
+        "Shotgunnova says up to three wrong answers still earn the ring, but only a perfect score earns the Gil. The amount differs: 59,630 in Jegged, a range in Shotgunnova."
+      ]
+    },
+    {
+      "id": "d4.world-final.eidolon-wall",
+      "name": "Secret of the Eidolon Wall",
+      "area": "world-final",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/41-Black-Mage-Village-and-Side-Quests.html (+ Kupo Nuts, Ragtime Mouse)"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Friendly Monsters and Ragtime Blues; Cracking the Code)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, RGTM, KPNT, FAQ)"
+        }
+      ],
+      "notes": [
+        "Guides differ on the details: nine circles or ten, and whether Eiko matters. Leaving all three out is safe.",
+        "Shotgunnova doesn’t mention the first visit with Dagger. Jegged and Steam both start with it."
+      ]
+    },
+    {
+      "id": "d4.chocobo-final.dive-shimmering-island",
+      "name": "Dive spot: the vanished island (Ultima Weapon)",
+      "area": "chocobo-final",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": "important",
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Ozma.html (+ Chocobo Dive Spots, Chocobo Beaches)"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Chocographs and World Map Treasures)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; BCHC, OZM1)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)"
+        }
+      ],
+      "notes": [
+        "Ultima Weapon is Zidane’s strongest weapon. With Soul Blade it puts several bosses to sleep, which gives you time to steal.",
+        "Bring a few spare peppers in case you miss."
+      ]
+    },
+    {
+      "id": "d4.chocobo-final.fat-chocobo-card",
+      "name": "Fat Chocobo Card",
+      "area": "chocobo-final",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Ozma.html (+ Chocobo Dive Spots, Chocobo Beaches)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; BCHC, OZM1)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.chocobo-final.beaches-21",
+      "name": "Visit all 21 beaches",
+      "area": "chocobo-final",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Ozma.html (+ Chocobo Dive Spots, Chocobo Beaches)"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Chocographs and World Map Treasures)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; BCHC, OZM1)"
+        }
+      ],
+      "notes": [
+        "Mist Continent (7): Makiki, Metalark, Nomarania, Tuhanda, Eesistern, Togull, Derek.",
+        "Outer Continent (6): Banyano, Kognish, Gegalrish, Falstead, Shengalasta, Dyshnose.",
+        "Lost Continent (2): Quelmiera and Ryuki, side by side on the north coast.",
+        "Islands (6): Lanshake (south of Chocobo’s Forest), Commure (Mognet Central), Everlang and Lanar (west of the Forgotten Continent), the Salvage Archipelago, and Palmnell (Chocobo’s Lagoon)."
+      ]
+    },
+    {
+      "id": "d4.chocobo-final.ozma",
+      "name": "Defeat Ozma",
+      "area": "chocobo-final",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": "important",
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Ozma.html (+ Chocobo Dive Spots, Chocobo Beaches)"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Chocographs and World Map Treasures)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; BCHC, OZM1)"
+        }
+      ],
+      "notes": [
+        "Open since the Air Garden on Disc 3, and it stays open.",
+        "You can fight without finishing the friendly monsters, but it’s far harder.",
+        "Guides disagree on one drop: a Pumice (Steam, Shotgunnova) or a Pumice Piece (Jegged)."
+      ]
+    },
+    {
+      "id": "d4.chocobo-final.steal-ozma-elixir",
+      "name": "Elixir (steal)",
+      "area": "chocobo-final",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": null,
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Ozma.html (+ Chocobo Dive Spots, Chocobo Beaches)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; BCHC, OZM1)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.chocobo-final.steal-ozma-robe-of-lords",
+      "name": "Robe of Lords (steal)",
+      "area": "chocobo-final",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": "important",
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Ozma.html (+ Chocobo Dive Spots, Chocobo Beaches)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; BCHC, OZM1)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.chocobo-final.steal-ozma-dark-matter",
+      "name": "Dark Matter (steal)",
+      "area": "chocobo-final",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": null,
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Ozma.html (+ Chocobo Dive Spots, Chocobo Beaches)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; BCHC, OZM1)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.chocobo-final.steal-ozma-pumice-piece",
+      "name": "Pumice Piece (steal)",
+      "area": "chocobo-final",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": null,
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Ozma.html (+ Chocobo Dive Spots, Chocobo Beaches)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; BCHC, OZM1)"
+        }
+      ],
+      "notes": [
+        "Two pieces make a Pumice, which teaches Dagger her last Eidolon."
+      ]
+    },
+    {
+      "id": "d4.lindblum-final.nero-start",
+      "name": "Nero family: first visit",
+      "area": "lindblum-final",
+      "verification": "verified",
+      "missability": "conditional",
+      "missableKind": "opportunity",
+      "priority": "important",
+      "lastOpportunity": "Best before you enter the last dungeon",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Nero-Family.html"
+        },
+        {
+          "source": "caves-of-narshe",
+          "section": "https://www.cavesofnarshe.com/ff9/nero-brothers.php"
+        },
+        {
+          "source": "gamer-guides",
+          "section": "https://www.gamerguides.com/final-fantasy-ix/guide/side-quests/misc-side-quests/nero-family-side-quest"
+        },
+        {
+          "source": "game8",
+          "section": "https://game8.co/games/Final-Fantasy-IX/archives/281018"
+        }
+      ],
+      "notes": [
+        "A late start can still work, because there are more scenes than you need."
+      ]
+    },
+    {
+      "id": "d4.lindblum-final.nero-finish",
+      "name": "Nero family: ninth visit (Protect Ring)",
+      "area": "lindblum-final",
+      "verification": "verified",
+      "missability": "conditional",
+      "missableKind": "opportunity",
+      "priority": "important",
+      "lastOpportunity": "Safest by the second save orb in the last dungeon",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Nero-Family.html"
+        },
+        {
+          "source": "caves-of-narshe",
+          "section": "https://www.cavesofnarshe.com/ff9/nero-brothers.php"
+        },
+        {
+          "source": "gamer-guides",
+          "section": "https://www.gamerguides.com/final-fantasy-ix/guide/side-quests/misc-side-quests/nero-family-side-quest"
+        },
+        {
+          "source": "game8",
+          "section": "https://game8.co/games/Final-Fantasy-IX/archives/281018"
+        }
+      ],
+      "notes": [
+        "Jegged’s walkthrough calls the second save orb the last chance, but its own quest page lists nine later scenes. Treat the orb as the safe deadline.",
+        "These lists probably all come from one official guide, so they may share mistakes."
+      ]
+    },
+    {
+      "id": "d4.memoria.steal-nova-dragon-remedy",
+      "name": "Remedy (steal)",
+      "area": "memoria",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": null,
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.memoria.steal-nova-dragon-dragon-wrist",
+      "name": "Dragon Wrist (steal)",
+      "area": "memoria",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": null,
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.memoria.steal-nova-dragon-grand-armor",
+      "name": "Grand Armor (steal)",
+      "area": "memoria",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": "important",
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)"
+        }
+      ],
+      "notes": [
+        "Black Mage Village can synthesise one for 45,000 Gil."
+      ]
+    },
+    {
+      "id": "d4.memoria.kains-lance",
+      "name": "Kain’s Lance (Freya)",
+      "area": "memoria",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": "important",
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Memoria)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)"
+        },
+        {
+          "source": "gamefaqs-aiex",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 4: Memoria)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.memoria.card-master-phantom",
+      "name": "Hidden card player: Master Phantom",
+      "area": "memoria",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html"
+        },
+        {
+          "source": "gamefaqs-aiex",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 4: Memoria)"
+        }
+      ],
+      "notes": [
+        "Jegged says they hold rare cards but doesn’t list them."
+      ]
+    },
+    {
+      "id": "d4.memoria.the-tower",
+      "name": "The Tower (Zidane)",
+      "area": "memoria",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": "important",
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Memoria)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)"
+        },
+        {
+          "source": "gamefaqs-aiex",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 4: Memoria)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.memoria.steal-maliris-genji-armor",
+      "name": "Genji Armor (steal)",
+      "area": "memoria",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": "important",
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)"
+        }
+      ],
+      "notes": [
+        "The Outer Island Chocograph holds the only other one."
+      ]
+    },
+    {
+      "id": "d4.memoria.steal-maliris-ultima-sword",
+      "name": "Ultima Sword (steal)",
+      "area": "memoria",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": null,
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)"
+        }
+      ],
+      "notes": [
+        "Daguerreo sells it for 14,000 Gil."
+      ]
+    },
+    {
+      "id": "d4.memoria.steal-maliris-masamune",
+      "name": "Masamune (steal)",
+      "area": "memoria",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": "important",
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)"
+        }
+      ],
+      "notes": [
+        "Black Mage Village can synthesise one, but it uses up a Zorlin Shape, which shops no longer sell."
+      ]
+    },
+    {
+      "id": "d4.memoria.angel-flute",
+      "name": "Angel Flute (Eiko)",
+      "area": "memoria",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": "important",
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Memoria)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)"
+        },
+        {
+          "source": "gamefaqs-aiex",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 4: Memoria)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.memoria.card-defense-phantom",
+      "name": "Hidden card player: Defense Phantom",
+      "area": "memoria",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html"
+        },
+        {
+          "source": "gamefaqs-aiex",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 4: Memoria)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.memoria.rune-claws",
+      "name": "Rune Claws (Amarant)",
+      "area": "memoria",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": "important",
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Memoria)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)"
+        },
+        {
+          "source": "gamefaqs-aiex",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 4: Memoria)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.memoria.steal-tiamat-blood-sword",
+      "name": "Blood Sword (steal)",
+      "area": "memoria",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": null,
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.memoria.steal-tiamat-feather-boots",
+      "name": "Feather Boots (steal)",
+      "area": "memoria",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": null,
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.memoria.steal-tiamat-grand-helm",
+      "name": "Grand Helm (steal)",
+      "area": "memoria",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": "important",
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)"
+        }
+      ],
+      "notes": [
+        "Black Mage Village can synthesise one for 20,000 Gil."
+      ]
+    },
+    {
+      "id": "d4.memoria.card-strong-phantom",
+      "name": "Hidden card player: Strong Phantom",
+      "area": "memoria",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html"
+        },
+        {
+          "source": "gamefaqs-aiex",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 4: Memoria)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.memoria-gate.hades",
+      "name": "Defeat Hades (opens his Synthesis Shop)",
+      "area": "memoria-gate",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": "important",
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html (+ Master Synthesist)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42; HDSY)"
+        },
+        {
+          "source": "gamefaqs-aiex",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 4: Memoria)"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Memoria)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)"
+        }
+      ],
+      "notes": [
+        "Newer versions show an icon where he hides. The original gives no sign, so keep pressing the button.",
+        "The shop also makes a Protect Ring (Dark Matter and Rebirth Ring, 40,000 Gil) and a Robe of Lords (White Robe and Black Robe, 30,000 Gil)."
+      ]
+    },
+    {
+      "id": "d4.memoria-gate.steal-hades-reflect-ring",
+      "name": "Reflect Ring (steal)",
+      "area": "memoria-gate",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": null,
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html (+ Master Synthesist)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42; HDSY)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.memoria-gate.steal-hades-running-shoes",
+      "name": "Running Shoes (steal)",
+      "area": "memoria-gate",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": null,
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html (+ Master Synthesist)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42; HDSY)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.memoria-gate.steal-hades-battle-boots",
+      "name": "Battle Boots (steal)",
+      "area": "memoria-gate",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": null,
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html (+ Master Synthesist)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42; HDSY)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.memoria-gate.steal-hades-robe-of-lords",
+      "name": "Robe of Lords (steal)",
+      "area": "memoria-gate",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": "important",
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html (+ Master Synthesist)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42; HDSY)"
+        }
+      ],
+      "notes": [
+        "His own shop can make one for 30,000 Gil."
+      ]
+    },
+    {
+      "id": "d4.memoria-gate.pumice",
+      "name": "Synthesise a Pumice (Dagger: Ark)",
+      "area": "memoria-gate",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": "important",
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html (+ Master Synthesist)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42; HDSY)"
+        },
+        {
+          "source": "gamefaqs-aiex",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 4: Memoria)"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Memoria)"
+        }
+      ],
+      "notes": [
+        "Pieces come from the Outer Island 2 Chocograph, the boss Ark on Disc 3, and Ozma.",
+        "Steam and Shotgunnova say beating Ozma gives you a finished Pumice, which would save you making one. Jegged says it’s only a piece.",
+        "Pumice Pieces absorb Shadow, so wear them for the Ozma fight before you combine them."
+      ]
+    },
+    {
+      "id": "d4.memoria-gate.tin-armor",
+      "name": "Synthesise Tin Armor (Steiner)",
+      "area": "memoria-gate",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html (+ Master Synthesist)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42; HDSY)"
+        },
+        {
+          "source": "gamefaqs-aiex",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 4: Memoria)"
+        }
+      ],
+      "notes": [
+        "There’s only one Hammer, and the Pumice Piece recipe uses it up too. Shotgunnova says holding on to it adds a short scene to the ending, so keep a separate save if you want both."
+      ]
+    },
+    {
+      "id": "d4.memoria-gate.steal-kraken-genji-helmet",
+      "name": "Genji Helmet (steal)",
+      "area": "memoria-gate",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": "important",
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html (+ Master Synthesist)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42; HDSY)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)"
+        }
+      ],
+      "notes": [
+        "A mountain crack on the Forgotten Continent holds another."
+      ]
+    },
+    {
+      "id": "d4.memoria-gate.steal-kraken-wizard-rod",
+      "name": "Wizard Rod (steal)",
+      "area": "memoria-gate",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": null,
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html (+ Master Synthesist)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42; HDSY)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.memoria-gate.steal-kraken-gluttons-robe",
+      "name": "Glutton’s Robe (steal)",
+      "area": "memoria-gate",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": null,
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html (+ Master Synthesist)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42; HDSY)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)"
+        }
+      ],
+      "notes": [
+        "Daguerreo’s Synthesis Shop made one for 6,000 Gil on Disc 3."
+      ]
+    },
+    {
+      "id": "d4.memoria-gate.steal-left-tentacle",
+      "name": "Elixir (steal)",
+      "area": "memoria-gate",
+      "verification": "single-source",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": null,
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42; HDSY)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.memoria-gate.steal-right-tentacle",
+      "name": "Elixir or Wing Edge (steal)",
+      "area": "memoria-gate",
+      "verification": "conflicting",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": null,
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42; HDSY)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)"
+        }
+      ],
+      "notes": [
+        "Shotgunnova lists an Elixir on each tentacle. Vinheim lists a Wing Edge on this one."
+      ]
+    },
+    {
+      "id": "d4.memoria-gate.card-rare-phantom",
+      "name": "Hidden card player: Rare Phantom",
+      "area": "memoria-gate",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html (+ Master Synthesist)"
+        },
+        {
+          "source": "gamefaqs-aiex",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 4: Memoria)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.memoria-gate.mace-of-zeus",
+      "name": "Mace of Zeus (Vivi)",
+      "area": "memoria-gate",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": "important",
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html (+ Master Synthesist)"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Memoria)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42; HDSY)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)"
+        },
+        {
+          "source": "gamefaqs-aiex",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 4: Memoria)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.memoria-gate.card-dark-phantom",
+      "name": "Hidden card player: Dark Phantom",
+      "area": "memoria-gate",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html (+ Master Synthesist)"
+        },
+        {
+          "source": "gamefaqs-aiex",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 4: Memoria)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.memoria-gate.steal-lich-genji-gloves",
+      "name": "Genji Gloves (steal)",
+      "area": "memoria-gate",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": "important",
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html (+ Master Synthesist)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42; HDSY)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)"
+        }
+      ],
+      "notes": [
+        "The dive spot south of the Forgotten Continent holds another pair."
+      ]
+    },
+    {
+      "id": "d4.memoria-gate.steal-lich-sirens-flute",
+      "name": "Siren’s Flute (steal)",
+      "area": "memoria-gate",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": null,
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html (+ Master Synthesist)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42; HDSY)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)"
+        }
+      ],
+      "notes": [
+        "Black Mage Village sells it for 7,000 Gil."
+      ]
+    },
+    {
+      "id": "d4.memoria-gate.steal-lich-black-robe",
+      "name": "Black Robe (steal)",
+      "area": "memoria-gate",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": "important",
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html (+ Master Synthesist)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42; HDSY)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)"
+        }
+      ],
+      "notes": [
+        "The dive spot south of the Forgotten Continent holds one too."
+      ]
+    },
+    {
+      "id": "d4.crystal-world.steal-deathguise-elixir",
+      "name": "Elixir (steal)",
+      "area": "crystal-world",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": null,
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/43-Crystal-World.html"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 43)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 48)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.crystal-world.steal-deathguise-black-belt",
+      "name": "Black Belt (steal)",
+      "area": "crystal-world",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": null,
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/43-Crystal-World.html"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 43)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 48)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.crystal-world.steal-deathguise-duel-claws",
+      "name": "Duel Claws (steal)",
+      "area": "crystal-world",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": "important",
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/43-Crystal-World.html"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 43)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 48)"
+        }
+      ],
+      "notes": [
+        "Black Mage Village can synthesise them for 16,000 Gil."
+      ]
+    },
+    {
+      "id": "d4.final-battle.steal-trance-kuja-ether",
+      "name": "Ether (steal)",
+      "area": "final-battle",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": "optional",
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/45-Kuja-and-Necron-Final-Showdown.html"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 43; BLKJ)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 48)"
+        }
+      ],
+      "notes": [
+        "The game ends after this, so it’s only for the record."
+      ]
+    },
+    {
+      "id": "d4.final-battle.steal-trance-kuja-white-robe",
+      "name": "White Robe (steal)",
+      "area": "final-battle",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": "optional",
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/45-Kuja-and-Necron-Final-Showdown.html"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 43; BLKJ)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 48)"
+        }
+      ],
+      "notes": [
+        "The game ends after this, so it’s only for the record."
+      ]
+    },
+    {
+      "id": "d4.final-battle.steal-trance-kuja-rebirth-ring",
+      "name": "Rebirth Ring (steal)",
+      "area": "final-battle",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": "optional",
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/45-Kuja-and-Necron-Final-Showdown.html"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 43; BLKJ)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 48)"
+        }
+      ],
+      "notes": [
+        "The game ends after this, so it’s only for the record."
+      ]
+    },
+    {
+      "id": "d4.final-battle.steal-last-boss-elixir",
+      "name": "Elixir (steal)",
+      "area": "final-battle",
+      "verification": "verified",
+      "missability": "permanent",
+      "missableKind": "steal",
+      "priority": "optional",
+      "lastOpportunity": "During the boss fight",
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/45-Kuja-and-Necron-Final-Showdown.html"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 43; BLKJ)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 48)"
+        }
+      ],
+      "notes": [
+        "The game ends after this, so it’s only for the record."
+      ]
+    },
+    {
+      "id": "d4.final-battle.finish-the-game",
+      "name": "Watch the ending",
+      "area": "final-battle",
+      "verification": "verified",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "jegged",
+          "section": "https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/45-Kuja-and-Necron-Final-Showdown.html"
+        },
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (All's Well That Ends Well; Blackjack)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 43; BLKJ)"
+        },
+        {
+          "source": "gamefaqs-vinheim",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 48)"
+        },
+        {
+          "source": "gamefaqs-aiex",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 4: Memoria)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d4.final-battle.blackjack",
+      "name": "Play Blackjack",
+      "area": "final-battle",
+      "verification": "single-source",
+      "missability": "none",
+      "missableKind": null,
+      "priority": null,
+      "lastOpportunity": null,
+      "evidence": [
+        {
+          "source": "steam-guide",
+          "section": "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (All's Well That Ends Well; Blackjack)"
+        },
+        {
+          "source": "gamefaqs-shotgunnova",
+          "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 43; BLKJ)"
+        }
+      ],
+      "notes": [
+        "Only the Steam guide describes the menu option, and it hasn’t been checked on Switch.",
+        "On the original PlayStation version you enter a button code on “The End” screen instead: R2, L1, R2, R2, Up, Cross, Right, Circle, Down, Triangle, L2, R1, R2, L1, Square, Square, Start."
+      ]
+    }
+  ],
+  "chocographs": [
+    {
+      "number": 1,
+      "name": "Streamside",
+      "digId": "d1.lindblum-kingdom.chocograph-1",
+      "treasureId": "d1.lindblum-kingdom.chocograph-1-treasure",
+      "treasureFromDisc": 1,
+      "treasureAbility": "Field",
+      "treasureLocation": "King Ed Plains, where the stream by Chocobo’s Forest meets the sea",
+      "reward": "2 Elixir, 3 Hi-Potion, 4 Ether, 2 Germinas Boots"
+    },
+    {
+      "number": 2,
+      "name": "Between Mountains",
+      "digId": "d1.lindblum-kingdom.chocograph-2",
+      "treasureId": "d1.lindblum-kingdom.chocograph-2-treasure",
+      "treasureFromDisc": 1,
+      "treasureAbility": "Field",
+      "treasureLocation": "Eunorus Plains coast, north-west of Lindblum",
+      "reward": "5 Potion, 5 Hi-Potion, 2 Tent, 2 Cotton Robe"
+    },
+    {
+      "number": 3,
+      "name": "Uncultivated Land",
+      "digId": "d1.lindblum-kingdom.chocograph-uncultivated-land",
+      "treasureId": "d3.chocographs-disc3.uncultivated-land-treasure",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Field",
+      "treasureLocation": "Marshy patch on the east bank of the river north of Treno, just east of the Evil Forest (Zamo Basin)",
+      "treasureTracks": "Tracks in Zamo Basin beside the marsh, reachable only by airship; with the Mountain ability, tracks on King Ed Plains or Edgecry Coast work too",
+      "treasureNote": "Needs an airship (Disc 3) or the Mountain ability. No special ability is needed to dig.",
+      "reward": "10 Antidote, Jade Armlet, 3 Wing Edge, Cargo Ship Card"
+    },
+    {
+      "number": 4,
+      "name": "Healing Shore",
+      "digId": "d1.daines-horse-basin.chocograph-healing-shore",
+      "treasureId": "d1.daines-horse-basin.chocograph-healing-shore-treasure",
+      "treasureFromDisc": 1,
+      "treasureAbility": "Field",
+      "treasureLocation": "Beach west of Burmecia and Cleyra",
+      "grants": "Reef",
+      "reward": "Reef ability (Choco can cross shallow water)"
+    },
+    {
+      "number": 5,
+      "name": "Abandoned Beach",
+      "digId": "d1.lindblum-kingdom.chocograph-abandoned-beach",
+      "treasureId": "d2.chocographs-disc2.abandoned-beach-treasure",
+      "treasureFromDisc": 2,
+      "treasureAbility": "Field",
+      "treasureLocation": "Gegalrich Shores, Outer Continent",
+      "treasureNote": "Reachable once the story takes you to the Outer Continent.",
+      "reward": "9 Phoenix Pinion, 5 Phoenix Down, 12 Peridot, Diamond Gloves"
+    },
+    {
+      "number": 6,
+      "name": "Cold Field",
+      "digId": "d1.lindblum-kingdom.chocograph-cold-field",
+      "treasureId": "d3.chocographs-disc3.cold-field-treasure",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Field",
+      "treasureLocation": "Quelmiera Shores, Lost Continent (near Esto Gaza)",
+      "treasureNote": "Needs a ship or airship to reach the Lost Continent.",
+      "reward": "5 Echo Screen, 7 Hi-Potion, 3 Tent, Theater Ship Card"
+    },
+    {
+      "number": 7,
+      "name": "Forgotten Lagoon",
+      "digId": "d3.chocographs-disc3.forgotten-lagoon-dig",
+      "treasureId": "d3.chocographs-disc3.forgotten-lagoon-treasure",
+      "digNeeds": "Reef",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Reef",
+      "treasureLocation": "Shallows north of the Forgotten Continent",
+      "reward": "8 Gysahl Greens, 5 Ether, 7 Hi-Potion, Dragon’s Claws"
+    },
+    {
+      "number": 8,
+      "name": "Faraway Lagoon",
+      "digId": "d1.lindblum-kingdom.chocograph-faraway-lagoon",
+      "treasureId": "d3.chocographs-disc3.faraway-lagoon-treasure",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Reef",
+      "treasureLocation": "Reef off the north-west Forgotten Continent",
+      "treasureNote": "Needs Reef plus a way to the Forgotten Continent.",
+      "reward": "37 Potion, 6 Magic Tag, Shield Armor, Gaia Gear"
+    },
+    {
+      "number": 9,
+      "name": "Abandoned Lagoon",
+      "digId": "d3.chocographs-disc3.abandoned-lagoon-dig",
+      "treasureId": "d3.chocographs-disc3.abandoned-lagoon-treasure",
+      "digNeeds": "Reef",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Reef",
+      "treasureLocation": "Shallows south of the Outer Continent",
+      "reward": "6 Soft, 4 Ether, Feather Boots, N-Kai Armlet"
+    },
+    {
+      "number": 10,
+      "name": "Bird's-Eye Lagoon",
+      "digId": "d1.daines-horse-basin.chocograph-birds-eye-lagoon",
+      "treasureId": "d1.daines-horse-basin.chocograph-birds-eye-lagoon-treasure",
+      "treasureFromDisc": 1,
+      "treasureAbility": "Reef",
+      "treasureLocation": "Island west of Qu's Marsh (Mist Continent)",
+      "reward": "8 Potion, 4 Phoenix Down, 3 Ether, Magician Robe"
+    },
+    {
+      "number": 11,
+      "name": "Small Beach",
+      "digId": "d1.daines-horse-basin.chocograph-small-beach",
+      "treasureId": "d1.daines-horse-basin.chocograph-small-beach-treasure",
+      "treasureFromDisc": 1,
+      "treasureAbility": "Reef",
+      "treasureLocation": "Lanshake Island, in the bay east of Lindblum",
+      "reward": "4 Remedy, 2 Elixir, 8 Rising Sun, Oak Staff"
+    },
+    {
+      "number": 12,
+      "name": "Dawn Lagoon",
+      "digId": "d3.chocographs-disc3.dawn-lagoon-dig",
+      "treasureId": "d3.chocographs-disc3.dawn-lagoon-treasure",
+      "digNeeds": "Reef",
+      "grants": "Mountain",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Reef",
+      "treasureLocation": "Bay south of Treno",
+      "reward": "Mountain ability (Choco can cross mountains)"
+    },
+    {
+      "number": 13,
+      "name": "Forbidden Forest",
+      "digId": "d3.chocographs-disc3.forbidden-forest-dig",
+      "treasureId": "d3.chocographs-disc3.forbidden-forest-treasure",
+      "digNeeds": "Mountain",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Mountain",
+      "treasureLocation": "Forest closed in by mountains near Dali",
+      "reward": "7 Ether, 2 Elixir, 10 Wing Edge, High Mage Staff"
+    },
+    {
+      "number": 14,
+      "name": "Green Plains",
+      "digId": "d3.chocographs-disc3.green-plains-dig",
+      "treasureId": "d3.chocographs-disc3.green-plains-treasure",
+      "digNeeds": "Mountain",
+      "grants": "Sea",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Mountain",
+      "treasureLocation": "Mountains above the Mist Continent’s north coast",
+      "reward": "Sea ability (Choco can cross deep water)"
+    },
+    {
+      "number": 15,
+      "name": "Dusk Plains",
+      "digId": "d3.chocographs-disc3.dusk-plains-dig",
+      "treasureId": "d3.forgotten-continent.dusk-plains-treasure",
+      "digNeeds": "Reef",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Mountain",
+      "treasureLocation": "Coast south-west of Oeilvert, Forgotten Continent",
+      "treasureNote": "Reachable once the story takes you to the Forgotten Continent. Some guides say digging it up needs Mountain.",
+      "reward": "12 Phoenix Down, 14 Ore, Kaiser Knuckles, Iron Man Card"
+    },
+    {
+      "number": 16,
+      "name": "Forgotten Plains",
+      "digId": "d3.chocographs-disc3.forgotten-plains-dig",
+      "treasureId": "d3.forgotten-continent.forgotten-plains-treasure",
+      "digNeeds": "Mountain",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Mountain",
+      "treasureLocation": "North-west peninsula, Forgotten Continent",
+      "treasureNote": "Reachable once the story takes you to the Forgotten Continent.",
+      "reward": "17 Ore, 5 Ether, 14 Opal, Demon’s Mail"
+    },
+    {
+      "number": 17,
+      "name": "Sea at Dusk",
+      "digId": "d3.chocographs-disc3.sea-at-dusk-dig",
+      "treasureId": "d3.chocographs-disc3.sea-at-dusk-treasure",
+      "digNeeds": "Sea",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Sea",
+      "treasureLocation": "Sea east of the Forgotten Continent",
+      "reward": "15 Phoenix Pinion, White Robe, Diamond, Masamune Card"
+    },
+    {
+      "number": 18,
+      "name": "Ocean",
+      "digId": "d3.chocographs-disc3.ocean-dig",
+      "treasureId": "d3.chocographs-disc3.ocean-treasure",
+      "digNeeds": "Sea",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Sea",
+      "treasureLocation": "Open sea west of the long island off the Forgotten Continent",
+      "reward": "27 Ore, Light Robe, Whale Whisker, Alexander Card"
+    },
+    {
+      "number": 19,
+      "name": "Cold Lagoon",
+      "digId": "d3.chocographs-disc3.cold-lagoon-dig",
+      "treasureId": "d3.chocographs-disc3.cold-lagoon-treasure",
+      "digNeeds": "Mountain",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Sea",
+      "treasureLocation": "Ice sheet on the north-west Lost Continent",
+      "reward": "11 Peridot, 9 Opal, 15 Sapphire, 19 Topaz"
+    },
+    {
+      "number": "piece",
+      "name": "Chocograph Piece 1",
+      "digId": "d1.lindblum-kingdom.chocograph-piece-1",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Sea",
+      "treasureLocation": "Assembled with the other five into the Mist Ocean Chocograph",
+      "reward": "One of six pieces of the Mist Ocean Chocograph"
+    },
+    {
+      "number": "piece",
+      "name": "Chocograph Piece 2",
+      "digId": "d1.daines-horse-basin.chocograph-piece-2",
+      "digNeeds": "Reef",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Sea",
+      "treasureLocation": "Assembled with the other five into the Mist Ocean Chocograph",
+      "reward": "One of six pieces of the Mist Ocean Chocograph"
+    },
+    {
+      "number": "piece",
+      "name": "Chocograph Piece 3",
+      "digId": "d3.chocographs-disc3.chocograph-piece-3",
+      "digNeeds": "Reef",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Sea",
+      "treasureLocation": "Assembled with the other five into the Mist Ocean Chocograph",
+      "reward": "One of six pieces of the Mist Ocean Chocograph"
+    },
+    {
+      "number": "piece",
+      "name": "Chocograph Piece 4",
+      "digId": "d3.chocographs-disc3.chocograph-piece-4",
+      "digNeeds": "Mountain",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Sea",
+      "treasureLocation": "Assembled with the other five into the Mist Ocean Chocograph",
+      "reward": "One of six pieces of the Mist Ocean Chocograph"
+    },
+    {
+      "number": "piece",
+      "name": "Chocograph Piece 5",
+      "digId": "d3.chocographs-disc3-air.chocograph-piece-5",
+      "digNeeds": "Sea",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Sea",
+      "treasureLocation": "Assembled with the other five into the Mist Ocean Chocograph",
+      "treasureNote": "Can only be dug up once you have the airship.",
+      "reward": "One of six pieces of the Mist Ocean Chocograph"
+    },
+    {
+      "number": "piece",
+      "name": "Chocograph Piece 6",
+      "digId": "d3.chocographs-disc3-air.chocograph-piece-6",
+      "digNeeds": "Sea",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Sea",
+      "treasureLocation": "Assembled with the other five into the Mist Ocean Chocograph",
+      "treasureNote": "Can only be dug up once you have the airship.",
+      "reward": "One of six pieces of the Mist Ocean Chocograph"
+    },
+    {
+      "number": 20,
+      "name": "Mist Ocean (all six pieces)",
+      "fromPieces": true,
+      "grants": "Sky",
+      "treasureId": "d3.chocographs-disc3.mist-ocean-treasure",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Sea",
+      "treasureLocation": "Small islands off the north-east Mist Continent",
+      "treasureNote": "The last pieces need the Mountain and Sea abilities and a late-game airship.",
+      "reward": "Sky ability (Choco can fly)"
+    },
+    {
+      "number": 21,
+      "name": "Outer Island",
+      "digId": "d3.chocographs-disc3-air.outer-island-dig",
+      "treasureId": "d3.chocographs-disc3-air.outer-island-treasure",
+      "digNeeds": "Sky",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Sky",
+      "treasureLocation": "Korua Island, east of the Outer Continent",
+      "reward": "21 Amethyst, 16 Garnet, Genji Armor, Ragnarok"
+    },
+    {
+      "number": 22,
+      "name": "Outer Island 2",
+      "digId": "d3.chocographs-disc3.outer-island-2-dig",
+      "treasureId": "d3.chocographs-disc3-air.outer-island-2-treasure",
+      "digNeeds": "Sea",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Sky",
+      "treasureLocation": "Likanmack Island, off the Outer Continent",
+      "reward": "11 Sapphire, Circlet, Pumice Piece, Hilda Garde 3 Card"
+    },
+    {
+      "number": 23,
+      "name": "Fairy Island",
+      "digId": "d3.chocographs-disc3-air.fairy-island-dig",
+      "treasureId": "d3.chocographs-disc3-air.fairy-island-treasure",
+      "digNeeds": "Sky",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Sky",
+      "treasureLocation": "Vile Island, south-west of the Outer Continent",
+      "reward": "33 Potion, 15 Annoyntment, Holy Miter, Dark Matter Card"
+    },
+    {
+      "number": 24,
+      "name": "Forgotten Island",
+      "digId": "d3.chocographs-disc3-air.forgotten-island-dig",
+      "treasureId": "d3.chocographs-disc3-air.forgotten-island-treasure",
+      "digNeeds": "Sky",
+      "treasureFromDisc": 3,
+      "treasureAbility": "Sky",
+      "treasureLocation": "Pilkiras Island, north of the Forgotten Continent",
+      "reward": "Ribbon, Rebirth Ring, 13 Amethyst, Ark Card"
+    }
+  ],
+  "images": [
+    {
+      "file": "images/official/char-zidane.webp",
+      "width": 182,
+      "height": 240,
+      "sourceUrl": "https://www.jp.square-enix.com/ff9/characters/images/zidane_cg.png",
+      "sourcePage": "https://www.jp.square-enix.com/ff9/characters/",
+      "modification": "Transparent margins trimmed, scaled to 240 px tall, converted to WebP. No other changes."
+    },
+    {
+      "file": "images/official/char-vivi.webp",
+      "width": 202,
+      "height": 240,
+      "sourceUrl": "https://www.jp.square-enix.com/ff9/characters/images/vivi_cg.png",
+      "sourcePage": "https://www.jp.square-enix.com/ff9/characters/",
+      "modification": "Transparent margins trimmed, scaled to 240 px tall, converted to WebP. No other changes."
+    },
+    {
+      "file": "images/official/char-garnet.webp",
+      "width": 169,
+      "height": 240,
+      "sourceUrl": "https://www.jp.square-enix.com/ff9/characters/images/garnet_cg.png",
+      "sourcePage": "https://www.jp.square-enix.com/ff9/characters/",
+      "modification": "Transparent margins trimmed, scaled to 240 px tall, converted to WebP. No other changes."
+    },
+    {
+      "file": "images/official/char-steiner.webp",
+      "width": 209,
+      "height": 240,
+      "sourceUrl": "https://www.jp.square-enix.com/ff9/characters/images/steiner_cg.png",
+      "sourcePage": "https://www.jp.square-enix.com/ff9/characters/",
+      "modification": "Transparent margins trimmed, scaled to 240 px tall, converted to WebP. No other changes."
+    },
+    {
+      "file": "images/official/char-freya.webp",
+      "width": 218,
+      "height": 240,
+      "sourceUrl": "https://www.jp.square-enix.com/ff9/characters/images/freija_cg.png",
+      "sourcePage": "https://www.jp.square-enix.com/ff9/characters/",
+      "modification": "Transparent margins trimmed, scaled to 240 px tall, converted to WebP. No other changes."
+    },
+    {
+      "file": "images/official/char-quina.webp",
+      "width": 276,
+      "height": 240,
+      "sourceUrl": "https://www.jp.square-enix.com/ff9/characters/images/quina_cg.png",
+      "sourcePage": "https://www.jp.square-enix.com/ff9/characters/",
+      "modification": "Transparent margins trimmed, scaled to 240 px tall, converted to WebP. No other changes."
+    },
+    {
+      "file": "images/official/char-eiko.webp",
+      "width": 193,
+      "height": 240,
+      "sourceUrl": "https://www.jp.square-enix.com/ff9/characters/images/eiko_cg.png",
+      "sourcePage": "https://www.jp.square-enix.com/ff9/characters/",
+      "modification": "Transparent margins trimmed, scaled to 240 px tall, converted to WebP. No other changes."
+    },
+    {
+      "file": "images/official/char-amarant.webp",
+      "width": 190,
+      "height": 240,
+      "sourceUrl": "https://www.jp.square-enix.com/ff9/characters/images/salamander_cg.png",
+      "sourcePage": "https://www.jp.square-enix.com/ff9/characters/",
+      "modification": "Transparent margins trimmed, scaled to 240 px tall, converted to WebP. No other changes."
+    },
+    {
+      "file": "images/official/loc-prima-vista-stage.webp",
+      "width": 266,
+      "height": 183,
+      "sourceUrl": "https://www.jp.square-enix.com/ff9/system/images/other_thumb_01.jpg",
+      "sourcePage": "https://www.jp.square-enix.com/ff9/system/",
+      "modification": "Converted to WebP at the original size. No cropping or edits."
+    },
+    {
+      "file": "images/official/loc-sword-fight.webp",
+      "width": 266,
+      "height": 183,
+      "sourceUrl": "https://www.jp.square-enix.com/ff9/system/images/other_thumb_09.jpg",
+      "sourcePage": "https://www.jp.square-enix.com/ff9/system/",
+      "modification": "Converted to WebP at the original size. No cropping or edits."
+    },
+    {
+      "file": "images/official/loc-dali-field.webp",
+      "width": 266,
+      "height": 183,
+      "sourceUrl": "https://www.jp.square-enix.com/ff9/system/images/ate_thumb_01.jpg",
+      "sourcePage": "https://www.jp.square-enix.com/ff9/system/",
+      "modification": "Converted to WebP at the original size. No cropping or edits."
+    },
+    {
+      "file": "images/official/loc-evil-forest-crash-site.webp",
+      "width": 266,
+      "height": 183,
+      "sourceUrl": "https://www.jp.square-enix.com/ff9/system/images/ate_thumb_02.jpg",
+      "sourcePage": "https://www.jp.square-enix.com/ff9/system/",
+      "modification": "Converted to WebP at the original size. No cropping or edits."
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 import { Download, Info, RotateCcw, Upload, ShieldAlert, Clock } from 'lucide-react';
 import { useRef, useState } from 'react';
-import { ALL_ENTRIES, DISCS, ENTRY_BY_ID, AREA_BY_ID } from '../data';
+import { ALL_ENTRIES, AREA_INDEX, DISCS, ENTRY_BY_ID, AREA_BY_ID } from '../data';
+import { shownLocation } from '../lib/spoilers';
 import { buildExport, exportFilename, parseImport } from '../lib/importExport';
 import { laterDiscDeadlines } from '../lib/missables';
 import { progressStore, useProgress, type ProgressState } from '../lib/progress';
@@ -89,14 +90,14 @@ export function ProgressPage() {
                     <a href={href({ name: 'area', areaId: a.id })} className="block px-4 py-2.5 hover:bg-panel-2/30">
                       <span className="flex items-baseline justify-between gap-3">
                         <span className="truncate text-[14px] text-ink">
-                          {a.order}. {a.location}
+                          {a.order}. {shownLocation(a, AREA_INDEX.get(a.id)!, state)}
                         </span>
                         <span className="tabular shrink-0 text-[12px] text-ink-2">
                           {p.done}/{p.total}
                         </span>
                       </span>
                       <span className="mt-1.5 block">
-                        <ProgressBar pct={p.pct} tone={p.pct === 100 ? 'gold' : 'blue'} label={`${a.location} completion`} />
+                        <ProgressBar pct={p.pct} tone={p.pct === 100 ? 'gold' : 'blue'} label={`${shownLocation(a, AREA_INDEX.get(a.id)!, state)} completion`} />
                       </span>
                     </a>
                   </li>

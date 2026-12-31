@@ -61,6 +61,9 @@ export type SourceId =
   | 'steam-guide'
   | 'steam-ate-guide'
   | 'psnprofiles-treasure'
+  | 'caves-of-narshe'
+  | 'gamer-guides'
+  | 'game8'
   | 'ff-wiki';
 
 /**
@@ -162,6 +165,8 @@ export interface Area {
   order: number;
   /** Place name (shared across visits). */
   location: string;
+  /** Shown instead of `location` until the area is revealed, when the place name itself is a spoiler. */
+  hiddenLocation?: string;
   /** Distinguishes visits — e.g. "Vivi's Arrival". */
   visit: string;
   /** Story chapter label shown on the Journey screen. */

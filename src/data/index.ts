@@ -2,6 +2,7 @@ import type { Area, ChecklistEntry, Disc } from '../types/game';
 import { disc1Areas } from './disc1';
 import { disc2Areas } from './disc2';
 import { disc3Areas } from './disc3';
+import { disc4Areas } from './disc4';
 
 /**
  * All discs. A disc’s areas can be written and tested while `available` is
@@ -11,7 +12,7 @@ export const DISCS: Disc[] = [
   { number: 1, title: 'Disc 1', areas: disc1Areas, available: true },
   { number: 2, title: 'Disc 2', areas: disc2Areas, available: true },
   { number: 3, title: 'Disc 3', areas: disc3Areas, available: true },
-  { number: 4, title: 'Disc 4', areas: [], available: false },
+  { number: 4, title: 'Disc 4', areas: disc4Areas, available: true },
 ];
 
 /**

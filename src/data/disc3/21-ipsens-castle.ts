@@ -21,7 +21,7 @@ export default defineArea(
     spoilerLevel: 2,
     departure: {
       trigger: 'Leaving the castle for the second time',
-      consequence: 'The story moves on to the shrines. No guide lists the castle among the places that close, but none confirms the chests stay either.',
+      consequence: 'The story moves on to the shrines. You can come back to the castle on Disc 4, and the coin will wait for you. No guide says whether the chests do.',
     },
     tips: [
       'Equip your weakest weapons: Dagger, Broadsword, Javelin, Fork. Skills and magic work as normal.',
@@ -30,11 +30,11 @@ export default defineArea(
       'Come back for the hidden rooms before you walk out. You go back in alone afterwards.',
     ],
   },
-  { missability: 'unconfirmed', missableKind: 'pickup', lastOpportunity: SAFE, sources: ALL },
+  { missability: 'unconfirmed', missableKind: 'pickup', lastOpportunity: SAFE, caveats: ['A Mognet delivery brings you back here on Disc 4, so this may well still be here. No guide confirms it.'], sources: ALL },
   [
     // ---- Before the boss
     { slug: 'dagger', name: 'Dagger', category: 'treasure', spot: 'Entrance hall — left', description: 'Chest behind the pillars. Equip it straight away.' },
-    { slug: 'aquarius-stellazzio', name: 'Aquarius (Stellazzio coin)', category: 'key-item', spot: 'Entrance hall — right', description: 'In the chest on the right.', rewardUniqueness: 'unique', missableKind: 'unique', priority: 'important', missability: 'unconfirmed', lastOpportunity: SAFE, caveats: ['Jegged and Shotgunnova say no Stellazzio coin can be missed, so it should wait for you. Take it now anyway.'] },
+    { slug: 'aquarius-stellazzio', name: 'Aquarius (Stellazzio coin)', category: 'key-item', spot: 'Entrance hall — right', description: 'In the chest on the right.', rewardUniqueness: 'unique', priority: 'important', missability: 'none', caveats: ['Shotgunnova still lists it here on Disc 4, and Jegged says no coin can be missed.'] },
     { slug: 'cats-claws', name: 'Cat’s Claws', category: 'treasure', spot: 'Kumool’s room — upper corner', description: 'Chest at the back.' },
     { slug: 'kumool-letter', name: 'Mognet: deliver Mogki’s letter to Kumool', category: 'mognet', spot: 'Kumool’s room', description: 'Hand over the letter.', requires: [ref(3, 'lindblum-airship', 'mogki-letter')], missableKind: 'opportunity', missability: 'unconfirmed', lastOpportunity: SAFE, caveats: ['Jegged says you get a Kupo Nut here if you’ve delivered your last one. No other guide mentions it.'], sources: MOGNET },
     { slug: 'javelin', name: 'Javelin', category: 'treasure', spot: 'Ladder room — left of the ladder', description: 'Slide down the pole, climb to the balcony, and jump left from the tall ladder.' },

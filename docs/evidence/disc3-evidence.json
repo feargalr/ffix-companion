@@ -85,6 +85,27 @@
       "author": "Final Fantasy Wiki (Fandom)",
       "url": "https://finalfantasy.fandom.com/wiki/Chocograph",
       "note": "Chocograph list and Chocograph Piece requirements."
+    },
+    "caves-of-narshe": {
+      "id": "caves-of-narshe",
+      "title": "The \"Nero Brothers\" Sidequest",
+      "author": "Caves of Narshe",
+      "url": "https://www.cavesofnarshe.com/ff9/nero-brothers.php",
+      "note": "Story points and visit count for the Disc 4 Nero family quest."
+    },
+    "gamer-guides": {
+      "id": "gamer-guides",
+      "title": "Nero Family Side Quest",
+      "author": "Gamer Guides",
+      "url": "https://www.gamerguides.com/final-fantasy-ix/guide/side-quests/misc-side-quests/nero-family-side-quest",
+      "note": "Cross-check for the Nero family quest."
+    },
+    "game8": {
+      "id": "game8",
+      "title": "Nero Family Side Quest Walkthrough",
+      "author": "Game8",
+      "url": "https://game8.co/games/Final-Fantasy-IX/archives/281018",
+      "note": "Cross-check for the Nero family quest."
     }
   },
   "entries": [
@@ -2000,7 +2021,9 @@
           "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 3: Lindblum)"
         }
       ],
-      "notes": []
+      "notes": [
+        "Lindblum stays open to the end of the game, but no guide lists this on a later visit."
+      ]
     },
     {
       "id": "d3.lindblum-recovery.guest-elixir",
@@ -2033,7 +2056,9 @@
           "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 3: Lindblum)"
         }
       ],
-      "notes": []
+      "notes": [
+        "Lindblum stays open to the end of the game, but no guide lists this on a later visit."
+      ]
     },
     {
       "id": "d3.lindblum-recovery.mogki-letter",
@@ -2087,7 +2112,9 @@
           "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 34)"
         }
       ],
-      "notes": []
+      "notes": [
+        "Lindblum stays open to the end of the game, but no guide lists this on a later visit."
+      ]
     },
     {
       "id": "d3.lindblum-recovery.serpents-gate-chimera-armlet",
@@ -2120,7 +2147,9 @@
           "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 3: Lindblum)"
         }
       ],
-      "notes": []
+      "notes": [
+        "Lindblum stays open to the end of the game, but no guide lists this on a later visit."
+      ]
     },
     {
       "id": "d3.lindblum-recovery.moodon-letter",
@@ -2211,7 +2240,9 @@
           "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 3: Lindblum)"
         }
       ],
-      "notes": []
+      "notes": [
+        "Lindblum stays open to the end of the game, but no guide lists this on a later visit."
+      ]
     },
     {
       "id": "d3.lindblum-recovery.gon-remedy",
@@ -2244,7 +2275,9 @@
           "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 3: Lindblum)"
         }
       ],
-      "notes": []
+      "notes": [
+        "Lindblum stays open to the end of the game, but no guide lists this on a later visit."
+      ]
     },
     {
       "id": "d3.lindblum-recovery.beautiful-potion",
@@ -2302,7 +2335,9 @@
           "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 3: Lindblum)"
         }
       ],
-      "notes": []
+      "notes": [
+        "Lindblum stays open to the end of the game, but no guide lists this on a later visit."
+      ]
     },
     {
       "id": "d3.lindblum-recovery.strange-potion",
@@ -2385,7 +2420,9 @@
           "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 3: Lindblum)"
         }
       ],
-      "notes": []
+      "notes": [
+        "Lindblum stays open to the end of the game, but no guide lists this on a later visit."
+      ]
     },
     {
       "id": "d3.lindblum-recovery.hideout-gil-970",
@@ -2418,7 +2455,9 @@
           "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 3: Lindblum)"
         }
       ],
-      "notes": []
+      "notes": [
+        "Lindblum stays open to the end of the game, but no guide lists this on a later visit."
+      ]
     },
     {
       "id": "d3.lindblum-recovery.hideout-gil-4826",
@@ -2451,7 +2490,9 @@
           "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 3: Lindblum)"
         }
       ],
-      "notes": []
+      "notes": [
+        "Lindblum stays open to the end of the game, but no guide lists this on a later visit."
+      ]
     },
     {
       "id": "d3.lindblum-recovery.mini-prima-vista",
@@ -6702,17 +6743,19 @@
           "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 3: Ipsen’s Castle)"
         }
       ],
-      "notes": []
+      "notes": [
+        "A Mognet delivery brings you back here on Disc 4, so this may well still be here. No guide confirms it."
+      ]
     },
     {
       "id": "d3.ipsens-castle.aquarius-stellazzio",
       "name": "Aquarius (Stellazzio coin)",
       "area": "ipsens-castle",
       "verification": "verified",
-      "missability": "unconfirmed",
-      "missableKind": "unique",
+      "missability": "none",
+      "missableKind": null,
       "priority": "important",
-      "lastOpportunity": "Safest before you leave the castle for the second time",
+      "lastOpportunity": null,
       "evidence": [
         {
           "source": "jegged",
@@ -6736,7 +6779,7 @@
         }
       ],
       "notes": [
-        "Jegged and Shotgunnova say no Stellazzio coin can be missed, so it should wait for you. Take it now anyway."
+        "Shotgunnova still lists it here on Disc 4, and Jegged says no coin can be missed."
       ]
     },
     {
@@ -6770,7 +6813,9 @@
           "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 3: Ipsen’s Castle)"
         }
       ],
-      "notes": []
+      "notes": [
+        "A Mognet delivery brings you back here on Disc 4, so this may well still be here. No guide confirms it."
+      ]
     },
     {
       "id": "d3.ipsens-castle.kumool-letter",
@@ -6830,7 +6875,9 @@
           "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 3: Ipsen’s Castle)"
         }
       ],
-      "notes": []
+      "notes": [
+        "A Mognet delivery brings you back here on Disc 4, so this may well still be here. No guide confirms it."
+      ]
     },
     {
       "id": "d3.ipsens-castle.broadsword",
@@ -6863,7 +6910,9 @@
           "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 3: Ipsen’s Castle)"
         }
       ],
-      "notes": []
+      "notes": [
+        "A Mognet delivery brings you back here on Disc 4, so this may well still be here. No guide confirms it."
+      ]
     },
     {
       "id": "d3.ipsens-castle.rod",
@@ -6896,7 +6945,9 @@
           "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 3: Ipsen’s Castle)"
         }
       ],
-      "notes": []
+      "notes": [
+        "A Mognet delivery brings you back here on Disc 4, so this may well still be here. No guide confirms it."
+      ]
     },
     {
       "id": "d3.ipsens-castle.barette",
@@ -6929,7 +6980,9 @@
           "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 3: Ipsen’s Castle)"
         }
       ],
-      "notes": []
+      "notes": [
+        "A Mognet delivery brings you back here on Disc 4, so this may well still be here. No guide confirms it."
+      ]
     },
     {
       "id": "d3.ipsens-castle.four-mirrors",
@@ -7107,7 +7160,9 @@
           "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 3: Ipsen’s Castle)"
         }
       ],
-      "notes": []
+      "notes": [
+        "A Mognet delivery brings you back here on Disc 4, so this may well still be here. No guide confirms it."
+      ]
     },
     {
       "id": "d3.ipsens-castle.mage-staff",
@@ -7141,7 +7196,8 @@
         }
       ],
       "notes": [
-        "Steam’s guide places this on your second visit. The other four put it here, straight after the boss."
+        "Steam’s guide places this on your second visit. The other four put it here, straight after the boss.",
+        "A Mognet delivery brings you back here on Disc 4, so this may well still be here. No guide confirms it."
       ]
     },
     {
@@ -7176,7 +7232,8 @@
         }
       ],
       "notes": [
-        "Steam’s guide places this on your second visit too."
+        "Steam’s guide places this on your second visit too.",
+        "A Mognet delivery brings you back here on Disc 4, so this may well still be here. No guide confirms it."
       ]
     },
     {
@@ -7211,7 +7268,8 @@
         }
       ],
       "notes": [
-        "The stair only appears if you solved the picture puzzle."
+        "The stair only appears if you solved the picture puzzle.",
+        "A Mognet delivery brings you back here on Disc 4, so this may well still be here. No guide confirms it."
       ]
     },
     {
@@ -7245,7 +7303,9 @@
           "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 3: Ipsen’s Castle)"
         }
       ],
-      "notes": []
+      "notes": [
+        "A Mognet delivery brings you back here on Disc 4, so this may well still be here. No guide confirms it."
+      ]
     },
     {
       "id": "d3.ipsens-castle.ancient-aroma",
@@ -7278,7 +7338,9 @@
           "section": "https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 3: Ipsen’s Castle)"
         }
       ],
-      "notes": []
+      "notes": [
+        "A Mognet delivery brings you back here on Disc 4, so this may well still be here. No guide confirms it."
+      ]
     },
     {
       "id": "d3.four-shrines.place-mirrors",

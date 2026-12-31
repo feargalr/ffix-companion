@@ -4,7 +4,7 @@ A mobile-first, offline-capable completionist checklist for **Final Fantasy IX**
 
 > *"I'm here in the story. What can I collect or do, and what should I finish before I leave?"*
 
-**Discs 1, 2 and 3 are complete:** 61 areas and 754 checklist entries covering treasure, hidden items, cards, key items, Active Time Events, boss steals, Mognet letters, Stiltzkin, sidequests, mini-games, Blue Magic and Chocographs. See [docs/DISC1_AUDIT.md](docs/DISC1_AUDIT.md), [docs/DISC2_CONTENT.md](docs/DISC2_CONTENT.md) and [docs/DISC3_CONTENT.md](docs/DISC3_CONTENT.md) (all contain spoilers). The data model is ready for Disc 4.
+**All four discs are complete:** 72 areas and 835 checklist entries covering treasure, hidden items, cards, key items, Active Time Events, boss steals, Mognet letters, Stiltzkin, sidequests, mini-games, Blue Magic and Chocographs. See [docs/DISC1_AUDIT.md](docs/DISC1_AUDIT.md), [docs/DISC2_CONTENT.md](docs/DISC2_CONTENT.md), [docs/DISC3_CONTENT.md](docs/DISC3_CONTENT.md) and [docs/DISC4_CONTENT.md](docs/DISC4_CONTENT.md) (all contain spoilers).
 
 Built with React, TypeScript, Vite and Tailwind CSS. It is installable as a PWA and hosted on GitHub Pages. There is no backend, no accounts and no tracking.
 
@@ -180,9 +180,10 @@ Facts were cross-checked against:
 - [Jegged.com — walkthrough](https://jegged.com/Games/Final-Fantasy-IX/) and [missables](https://jegged.com/Games/Final-Fantasy-IX/Tips-and-Tricks/Missable-Items-and-Events.html)
 - [GameFAQs — bover_87’s guide & Missable Item Walkthrough](https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/71891/missable-item-walkthrough)
 - [GameFAQs — vinheim’s guide](https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953)
-- [GameFAQs](https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs) — Shotgunnova’s and A I e x’s guides (Disc 3)
+- [GameFAQs](https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs) — Shotgunnova’s and A I e x’s guides (Discs 3 and 4)
 - [GameFAQs — Fishy071’s Chocobo guide](https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/42402) and [Red Scarlet’s Chocograph guide](https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/10330)
 - [Steam Community — FFIX 100% Achievement Guide (lylat & ponkberry)](https://steamcommunity.com/sharedfiles/filedetails/?id=665159772) and [ATE guide (karinms)](https://steamcommunity.com/sharedfiles/filedetails/?id=665189459)
+- [Caves of Narshe](https://www.cavesofnarshe.com/ff9/nero-brothers.php), [Gamer Guides](https://www.gamerguides.com/final-fantasy-ix/guide/side-quests/misc-side-quests/nero-family-side-quest) and [Game8](https://game8.co/games/Final-Fantasy-IX/archives/281018) — one Disc 4 side quest
 
 All descriptions are original. No guide text or screenshots from guides are included. The only game imagery is the small set of official images described above. Everything else in the visual style is CSS and SVG.
 

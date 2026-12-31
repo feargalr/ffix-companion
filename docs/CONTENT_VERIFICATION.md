@@ -18,7 +18,7 @@ Four independent walkthroughs (Jegged; bover_87 and vinheim on GameFAQs; lylat &
 - Fishy071’s and Red Scarlet’s Chocograph guides;
 - bover_87’s sidequest pages (Mognet, Kupo Nuts, Stiltzkin, Stellazzio, Chocobo Hot & Cold).
 
-Disc 3 uses Jegged, both Steam guides, vinheim, and two further GameFAQs guides by Shotgunnova and A I e x. Vinheim and Shotgunnova are not fully independent, so they count as one source when only those two agree.
+Disc 3 uses Jegged, both Steam guides, vinheim, and two further GameFAQs guides by Shotgunnova and A I e x. Vinheim and Shotgunnova are not fully independent, so they count as one source when only those two agree. Disc 4 uses the same guides plus three pages on one side quest; see **[DISC4_CONTENT.md](./DISC4_CONTENT.md)**.
 
 URLs are listed in `src/data/sources.ts` and in the audit.
 
@@ -42,7 +42,7 @@ Agreement between guides is not treated as proof on its own. Every conflict foun
 ## Open questions
 
 These are kept in sync with the audit’s “Unresolved” list:
-- whether Burmecia’s chests and Cancer coin survive later visits (two sources say yes, one says no);
+- whether Burmecia’s chests survive later visits (the city can be revisited, but sources disagree about the chests);
 - whether the Ice Cavern can be re-entered on Disc 2;
 - the exact cut-offs of three Lindblum ATEs;
 - the Autograph/Moogle Suit deadline (single source);

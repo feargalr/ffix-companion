@@ -85,6 +85,27 @@ export const SOURCES: Record<SourceId, Source> = {
     url: 'https://finalfantasy.fandom.com/wiki/Chocograph',
     note: 'Chocograph list and Chocograph Piece requirements.',
   },
+  'caves-of-narshe': {
+    id: 'caves-of-narshe',
+    title: 'The "Nero Brothers" Sidequest',
+    author: 'Caves of Narshe',
+    url: 'https://www.cavesofnarshe.com/ff9/nero-brothers.php',
+    note: 'Story points and visit count for the Disc 4 Nero family quest.',
+  },
+  'gamer-guides': {
+    id: 'gamer-guides',
+    title: 'Nero Family Side Quest',
+    author: 'Gamer Guides',
+    url: 'https://www.gamerguides.com/final-fantasy-ix/guide/side-quests/misc-side-quests/nero-family-side-quest',
+    note: 'Cross-check for the Nero family quest.',
+  },
+  game8: {
+    id: 'game8',
+    title: 'Nero Family Side Quest Walkthrough',
+    author: 'Game8',
+    url: 'https://game8.co/games/Final-Fantasy-IX/archives/281018',
+    note: 'Cross-check for the Nero family quest.',
+  },
 };
 
 /**
@@ -121,7 +142,8 @@ export const AREA_SECTIONS: Record<string, Partial<Record<SourceId, string>>> = 
     'steam-ate-guide': 'https://steamcommunity.com/sharedfiles/filedetails/?id=665189459 (Evil Forest 6)',
   },
   'gunitas-basin': {
-    jegged: 'https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-1/04-The-Evil-Forest.html (Gunitas Basin)',
+    jegged: 'https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-1/04-The-Evil-Forest.html (Gunitas Basin; + Side-Quests/Ragtime-Mouse.html)',
+    'gamefaqs-shotgunnova': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, RGTM)',
     'gamefaqs-bover': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/71891/evil-forest (Gunitas Basin)',
     'gamefaqs-vinheim': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 04)',
     'steam-ate-guide': 'https://steamcommunity.com/sharedfiles/filedetails/?id=665189459 (Teach Me, Mogster! Lesson 1)',
@@ -198,6 +220,7 @@ export const AREA_SECTIONS: Record<string, Partial<Record<SourceId, string>>> = 
     'steam-guide': 'https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Burmecia Arch)',
   },
   burmecia: {
+    'gamefaqs-shotgunnova': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41)',
     'psnprofiles-treasure': 'https://psnprofiles.com/guide/8130-final-fantasy-ix-rank-s-treasure-hunter-guide (Burmecia (Discs 1, 2, 3, and 4))',
     jegged: 'https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-1/10-Burmecia.html',
     'jegged-missables': 'https://jegged.com/Games/Final-Fantasy-IX/Tips-and-Tricks/Missable-Items-and-Events.html (One-Time Areas; Stiltzkin)',
@@ -503,5 +526,73 @@ export const AREA_SECTIONS: Record<string, Partial<Record<SourceId, string>>> = 
     'gamefaqs-shotgunnova': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 40)',
     'gamefaqs-vinheim': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 45)',
     'gamefaqs-aiex': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 3: Pandemonium)',
+  },
+  'black-mage-village-final': {
+    jegged: 'https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/41-Black-Mage-Village-and-Side-Quests.html',
+    'steam-guide': 'https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Memoria: Invincible)',
+    'gamefaqs-shotgunnova': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; shops SH52–SH54)',
+    'gamefaqs-vinheim': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)',
+    'gamefaqs-aiex': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 4: Black Mage Village)',
+  },
+  'alexandria-final': {
+    jegged: 'https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Stiltzkin.html',
+    'steam-guide': "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Alexandria & Quan's Dwelling Cleanup)",
+    'gamefaqs-shotgunnova': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; STZK, HLPM)',
+    'gamefaqs-vinheim': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)',
+  },
+  'treno-final': {
+    jegged: 'https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Stellazzio.html (+ Excalibur, Treno Auction House, Knight’s House)',
+    'steam-guide': 'https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Stellazzio Sidequest, Excalibur and Treasure Hunter Rank S)',
+    'gamefaqs-shotgunnova': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; STZC, THSH, KHFC, EXCL, SH55)',
+    'gamefaqs-vinheim': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)',
+  },
+  'mognet-central': {
+    jegged: 'https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Mognet-Central.html',
+    'steam-guide': 'https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Mognet Central Sidequest)',
+    'gamefaqs-shotgunnova': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; HLPM)',
+    'gamefaqs-vinheim': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)',
+  },
+  'world-final': {
+    jegged: 'https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/41-Black-Mage-Village-and-Side-Quests.html (+ Kupo Nuts, Ragtime Mouse)',
+    'steam-guide': 'https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Friendly Monsters and Ragtime Blues; Cracking the Code)',
+    'gamefaqs-shotgunnova': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, RGTM, KPNT, FAQ)',
+  },
+  'chocobo-final': {
+    jegged: 'https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Ozma.html (+ Chocobo Dive Spots, Chocobo Beaches)',
+    'steam-guide': 'https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Chocographs and World Map Treasures)',
+    'gamefaqs-shotgunnova': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 41; BCHC, OZM1)',
+    'gamefaqs-vinheim': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 46)',
+  },
+  'lindblum-final': {
+    jegged: 'https://jegged.com/Games/Final-Fantasy-IX/Side-Quests/Nero-Family.html',
+    'caves-of-narshe': 'https://www.cavesofnarshe.com/ff9/nero-brothers.php',
+    'gamer-guides': 'https://www.gamerguides.com/final-fantasy-ix/guide/side-quests/misc-side-quests/nero-family-side-quest',
+    game8: 'https://game8.co/games/Final-Fantasy-IX/archives/281018',
+  },
+  'memoria': {
+    jegged: 'https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html',
+    'steam-guide': 'https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Memoria)',
+    'gamefaqs-shotgunnova': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42)',
+    'gamefaqs-vinheim': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)',
+    'gamefaqs-aiex': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 4: Memoria)',
+  },
+  'memoria-gate': {
+    jegged: 'https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/42-Memoria.html (+ Master Synthesist)',
+    'steam-guide': 'https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (Memoria)',
+    'gamefaqs-shotgunnova': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 42; HDSY)',
+    'gamefaqs-vinheim': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 47)',
+    'gamefaqs-aiex': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 4: Memoria)',
+  },
+  'crystal-world': {
+    jegged: 'https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/43-Crystal-World.html',
+    'gamefaqs-shotgunnova': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 43)',
+    'gamefaqs-vinheim': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 48)',
+  },
+  'final-battle': {
+    jegged: 'https://jegged.com/Games/Final-Fantasy-IX/Walkthrough/Disc-4/45-Kuja-and-Necron-Final-Showdown.html',
+    'steam-guide': "https://steamcommunity.com/sharedfiles/filedetails/?id=665159772 (All's Well That Ends Well; Blackjack)",
+    'gamefaqs-shotgunnova': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (Shotgunnova, section 43; BLKJ)',
+    'gamefaqs-vinheim': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs/67953 (Area 48)',
+    'gamefaqs-aiex': 'https://gamefaqs.gamespot.com/ps/197338-final-fantasy-ix/faqs (A I e x, Disc 4: Memoria)',
   },
 };

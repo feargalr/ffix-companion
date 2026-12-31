@@ -88,4 +88,7 @@ export const SOURCE_SHORT: Record<SourceId, string> = {
   'steam-ate-guide': 'Steam ATE guide',
   'psnprofiles-treasure': 'PSNProfiles treasure guide',
   'ff-wiki': 'Final Fantasy Wiki',
+  'caves-of-narshe': 'Caves of Narshe',
+  'gamer-guides': 'Gamer Guides',
+  game8: 'Game8',
 };

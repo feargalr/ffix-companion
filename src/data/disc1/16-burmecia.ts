@@ -6,7 +6,7 @@ const WALKTHROUGHS: SourceId[] = ['jegged', 'gamefaqs-bover', 'gamefaqs-vinheim'
 
 /** Shared note for ordinary pickups: the sources disagree about revisiting. */
 const REVISIT_CONFLICT =
-  'Sources disagree. The PSNProfiles treasure guide lists this chest as collectable on Discs 1–4, and GameFAQs implies the city can be revisited. Jegged calls Burmecia a one-time area whose treasure is gone for good. No source says how you get back into the city later. Collect it now to be safe.';
+  'You can come back to the city on Disc 4, but sources disagree about this chest. The PSNProfiles treasure guide lists it as collectable on Discs 1–4. Jegged says the treasure here is gone for good. Collect it now to be safe.';
 
 export default defineArea(
   {
@@ -24,7 +24,7 @@ export default defineArea(
     departure: {
       trigger: 'Climbing the palace steps to the final Disc 1 battle',
       consequence:
-        "Disc 1 ends after the battle and its scenes. Stiltzkin's 333-Gil deal, the boss steals and the chance to deliver Atla's Kupo Nut end with it. The city's ordinary chests and the Cancer coin are listed as available on later discs by two sources (one source disagrees).",
+        "Disc 1 ends after the battle and its scenes. Stiltzkin's 333-Gil deal, the boss steals and the chance to deliver Atla's Kupo Nut end with it. You can come back to the city on Disc 4 and still collect the Cancer coin. Sources disagree about the ordinary chests, so take them now.",
     },
     tips: [
       'Several chests here are Mimics, which are optional fights. A Mimic can summon a Magic Vice, which Quina can eat for Magic Hammer.',
@@ -49,15 +49,13 @@ export default defineArea(
       category: 'key-item',
       spot: 'Suburb — first street',
       description: 'Behind the overturned cart (a small wooden box) halfway down the first street.',
-      missability: 'unconfirmed',
-      missableKind: 'unique',
+      missability: 'none',
       rewardUniqueness: 'unique',
       priority: 'important',
-      lastOpportunity: 'Collect now (GameFAQs and PSNProfiles: available later; Jegged: one-time)',
-      verification: 'conflicting',
+      sources: [...WALKTHROUGHS, 'gamefaqs-shotgunnova', 'psnprofiles-treasure'],
       caveats: [
         'Each Stellazzio coin has exactly one location, so there is no other way to get Cancer.',
-        'GameFAQs’ Stellazzio list says none of the 13 coins are missable, even on Disc 4. The PSNProfiles treasure guide lists Cancer under Burmecia for Discs 1–4. Jegged lists Burmecia as a one-time area. The evidence favours “not missable”, but it hasn’t been confirmed in-game.',
+        'You can come back for it, even on Disc 4. Jegged’s Disc 1 page calls Burmecia a one-time area, but its own later pages send you back here and say every coin can still be found.',
       ],
     },
     {

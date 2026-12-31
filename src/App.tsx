@@ -2,8 +2,10 @@ import { useEffect } from 'react';
 import { BottomNav } from './components/BottomNav';
 import { UpdatePrompt } from './components/UpdatePrompt';
 import { SquareEnixNotice } from './components/OfficialImage';
-import { AREA_BY_ID } from './data';
+import { AREA_BY_ID, AREA_INDEX } from './data';
+import { useProgress } from './lib/progress';
 import { useRoute } from './lib/router';
+import { shownLocation } from './lib/spoilers';
 import { AboutPage } from './pages/AboutPage';
 import { AreaPage } from './pages/AreaPage';
 import { JourneyPage } from './pages/JourneyPage';
@@ -12,10 +14,12 @@ import { SearchPage } from './pages/SearchPage';
 
 export default function App() {
   const route = useRoute();
+  const state = useProgress();
+  const area = route.name === 'area' ? AREA_BY_ID.get(route.areaId) : undefined;
 
   const pageTitle =
     route.name === 'area'
-      ? AREA_BY_ID.get(route.areaId)?.location
+      ? area && shownLocation(area, AREA_INDEX.get(area.id)!, state)
       : route.name === 'journey'
         ? undefined
         : route.name[0].toUpperCase() + route.name.slice(1);

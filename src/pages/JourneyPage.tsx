@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { ALL_AREAS, ALL_ENTRIES, AREA_INDEX, DISCS, getArea } from '../data';
 import { useProgress } from '../lib/progress';
 import { href } from '../lib/router';
-import { isAreaRevealed } from '../lib/spoilers';
+import { isAreaRevealed, shownLocation } from '../lib/spoilers';
 import { areaProgress, outstandingWarnings, progressOf } from '../lib/stats';
 import { beforeYouLeave } from '../lib/missables';
 import { Ornament, Pointer, ProgressBar, ProgressRing } from '../components/ui';
@@ -125,7 +125,7 @@ export function JourneyPage() {
                       )}
                     </span>
                     <span className="min-w-0 flex-1">
-                      <span className="block truncate text-[15px] font-medium text-ink">{a.location}</span>
+                      <span className="block truncate text-[15px] font-medium text-ink">{shownLocation(a, idx, state)}</span>
                       <span className="block truncate text-[12px] text-ink-3">
                         {revealed ? a.visit : 'Details hidden until you get closer'}
                         {a.optional && revealed ? ' · Optional' : ''}

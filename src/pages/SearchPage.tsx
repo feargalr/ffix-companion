@@ -6,7 +6,7 @@ import { SECTIONS, type SectionId } from '../lib/labels';
 import { useProgress } from '../lib/progress';
 import { href } from '../lib/router';
 import { buildIndex, search, searchAreas, type SearchFilters } from '../lib/search';
-import { isAreaRevealed } from '../lib/spoilers';
+import { isAreaRevealed, shownLocation } from '../lib/spoilers';
 import { isExcluded } from '../lib/stats';
 import { EntryRow } from '../components/EntryRow';
 
@@ -49,7 +49,12 @@ export function SearchPage({ initialQuery = '' }: { initialQuery?: string }) {
     return { results: visible, hiddenAhead: all.length - visible.length };
   }, [deferredQ, areaId, section, miss, status, state, includeAhead, spoilersOff, hasQuery, hasFilter]);
 
-  const areaHits = hasQuery ? searchAreas(ALL_AREAS, deferredQ) : [];
+  // Matching a hidden name would give it away, so those areas only match once revealed.
+  const areaHits = hasQuery
+    ? searchAreas(ALL_AREAS, deferredQ).filter(
+        ({ area }) => !area.hiddenLocation || isAreaRevealed(AREA_INDEX.get(area.id)!, state),
+      )
+    : [];
 
   return (
     <div className="space-y-4">
@@ -90,7 +95,7 @@ export function SearchPage({ initialQuery = '' }: { initialQuery?: string }) {
             <optgroup key={d.number} label={d.title}>
               {d.areas.map((a) => (
                 <option key={a.id} value={a.id}>
-                  {a.order}. {a.location}
+                  {a.order}. {shownLocation(a, AREA_INDEX.get(a.id)!, state)}
                   {isAreaRevealed(AREA_INDEX.get(a.id)!, state) ? ` — ${a.visit}` : ''}
                 </option>
               ))}

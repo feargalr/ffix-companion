@@ -66,10 +66,10 @@ export default defineArea(
       description:
         'From now on, random encounters in world-map forests can spawn the Ragtime Mouse, who asks true/false questions. Correct answers pay Gil and items.',
       caveats: [
-        'Sources say he can be found later in the game too, so there is no rush.',
+        'He keeps appearing until the end of the game, so there is no rush. The prize for finishing the quiz is listed with the Disc 4 side quests.',
         'Individual questions are not tracked here. Check this off when you have met him on Disc 1, if you like.',
       ],
-      sources: ['gamefaqs-bover', 'gamefaqs-vinheim'],
+      sources: ['jegged', 'gamefaqs-bover', 'gamefaqs-vinheim', 'gamefaqs-shotgunnova'],
     },
   ],
 );

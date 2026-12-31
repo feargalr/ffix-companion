@@ -5,7 +5,7 @@ import { SECTIONS } from '../lib/labels';
 import { beforeYouLeave } from '../lib/missables';
 import { progressStore, useProgress } from '../lib/progress';
 import { href } from '../lib/router';
-import { isAreaRevealed } from '../lib/spoilers';
+import { isAreaRevealed, shownLocation } from '../lib/spoilers';
 import { areaProgress } from '../lib/stats';
 import { BeforeYouLeave } from '../components/BeforeYouLeave';
 import { ChecklistSection } from '../components/ChecklistSection';
@@ -49,6 +49,7 @@ export function AreaPage({ areaId, entryId }: { areaId: string; entryId?: string
   const next = ALL_AREAS[index + 1];
   const p = areaProgress(area, state.completed);
   const warn = beforeYouLeave(area, ALL_ENTRIES, state.completed);
+  const placeName = revealed ? area.location : shownLocation(area, index, state);
   const spoilersAllowed = state.settings.spoilers === 'all';
 
   return (
@@ -62,13 +63,13 @@ export function AreaPage({ areaId, entryId }: { areaId: string; entryId?: string
             <p className="text-[11px] font-semibold tracking-wider text-ink-3 uppercase">
               Disc {area.disc} · {area.chapter}
             </p>
-            <h1 className="ff-title truncate text-[19px] leading-tight font-semibold text-ink">{area.location}</h1>
+            <h1 className="ff-title truncate text-[19px] leading-tight font-semibold text-ink">{placeName}</h1>
             <p className="truncate text-[13px] text-gold-2">{revealed ? area.visit : '—'}</p>
           </div>
           <AreaNavButton to={next?.id} dir="next" />
         </div>
         <div className="mt-2 flex items-center gap-3">
-          <ProgressBar pct={p.pct} tone={p.pct === 100 ? 'gold' : 'blue'} label={`${area.location} completion`} />
+          <ProgressBar pct={p.pct} tone={p.pct === 100 ? 'gold' : 'blue'} label={`${placeName} completion`} />
           <span className="tabular shrink-0 text-[13px] font-semibold text-ink-2">
             {p.done} / {p.total}
           </span>
@@ -187,10 +188,13 @@ export function AreaPage({ areaId, entryId }: { areaId: string; entryId?: string
             {prev ? (
               <a href={href({ name: 'area', areaId: prev.id })} className="ff-btn-ghost justify-start text-left text-[13px]">
                 <ChevronLeft className="size-4 shrink-0" aria-hidden="true" />
-                <span className="truncate">{prev.location}</span>
+                <span className="truncate">{shownLocation(prev, index - 1, state)}</span>
               </a>
             ) : (
               <span />
+            )}
+            {!next && area.disc === 4 && (
+              <p className="flex items-center justify-end px-2 text-right text-[13px] text-ink-3">The end of the game</p>
             )}
             {next && (
               <a href={href({ name: 'area', areaId: next.id })} className="ff-btn-ghost justify-end text-right text-[13px]">

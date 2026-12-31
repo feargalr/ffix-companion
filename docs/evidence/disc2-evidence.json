@@ -85,6 +85,27 @@
       "author": "Final Fantasy Wiki (Fandom)",
       "url": "https://finalfantasy.fandom.com/wiki/Chocograph",
       "note": "Chocograph list and Chocograph Piece requirements."
+    },
+    "caves-of-narshe": {
+      "id": "caves-of-narshe",
+      "title": "The \"Nero Brothers\" Sidequest",
+      "author": "Caves of Narshe",
+      "url": "https://www.cavesofnarshe.com/ff9/nero-brothers.php",
+      "note": "Story points and visit count for the Disc 4 Nero family quest."
+    },
+    "gamer-guides": {
+      "id": "gamer-guides",
+      "title": "Nero Family Side Quest",
+      "author": "Gamer Guides",
+      "url": "https://www.gamerguides.com/final-fantasy-ix/guide/side-quests/misc-side-quests/nero-family-side-quest",
+      "note": "Cross-check for the Nero family quest."
+    },
+    "game8": {
+      "id": "game8",
+      "title": "Nero Family Side Quest Walkthrough",
+      "author": "Game8",
+      "url": "https://game8.co/games/Final-Fantasy-IX/archives/281018",
+      "note": "Cross-check for the Nero family quest."
     }
   },
   "entries": [

@@ -190,7 +190,7 @@ export default defineArea(
       reward: 'Stellazzio coin (redeemable much later)',
       caveats: [
         'Stellazzio coins are part of a long-running sidequest. Trading them in comes much later.',
-        'One Steam guide says Dali can’t be visited late in the game. Jegged and GameFAQs say no Stellazzio coin can be missed, but there’s no reason to wait.',
+        'One Steam guide says Dali closes before Disc 4. Shotgunnova lists this coin there on Disc 4, Vinheim leaves Dali off its list of places that close, and Jegged says no coin can be missed. There’s still no reason to wait.',
       ],
       missability: 'none',
     },

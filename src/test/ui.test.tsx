@@ -170,6 +170,16 @@ describe('app', () => {
     expect(screen.getByRole('region', { name: 'Treasure & Items' })).toBeInTheDocument();
   });
 
+  it('keeps a late place name out of the page and tab title until it is revealed', async () => {
+    progressStore.updateSettings({ spoilers: 'safe' });
+    render(<App />);
+    await go('#/area/crystal-world');
+    expect(document.title).toBe('The Last Dungeon · FFIX Companion');
+    expect(screen.queryByText(/Crystal World/)).not.toBeInTheDocument();
+    act(() => progressStore.updateSettings({ spoilers: 'all' }));
+    expect(document.title).toBe('Crystal World · FFIX Companion');
+  });
+
   it('jumps from a search deep link to the entry', async () => {
     render(<App />);
     await go('#/area/dali?entry=d1.dali.aries-stellazzio');

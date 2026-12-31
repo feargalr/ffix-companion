@@ -26,7 +26,7 @@ export default defineArea(
       'Places to look for the shadow: a tiny wooded isle north-west of the Lagoon, the left tip of the claw-shaped south-east corner of the Outer Continent, the cliff behind Alexandria, the middle of the ocean between all four continents, and the north-east Forgotten Continent.',
       'Once you’ve found the garden, it’s marked on your map from then on.',
       'Fat Chocobo also starts a quest to visit all 21 beaches. It needs every dive spot, and the last one only opens on Disc 4.',
-      'There’s a dangerous optional fight at the back of the garden. Leave it alone for now, and finish the friendly monsters first.',
+      'There’s a dangerous optional fight at the back of the garden. It’s open from now until the end of the game, so finish the friendly monsters first. It’s listed with the Disc 4 side quests.',
       'Nothing here closes.',
     ],
   },

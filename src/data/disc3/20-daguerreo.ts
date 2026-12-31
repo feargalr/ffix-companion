@@ -24,6 +24,7 @@ export default defineArea(
     tips: [
       'It’s on the largest island south of the Forgotten Continent.',
       'Buy a Zorlin Shape here for the Sargatanas, Zidane’s best weapon for now.',
+      'Keep one Venetia Shield and a pair of Tiger Fangs. Amarant’s best Disc 4 synthesis needs them, and shops stop listing both.',
       'The Octagon Rod is sold here too, if you didn’t buy one for Vivi at Esto Gaza.',
       'To move the scholar who blocks the ladder, check the pile of books on the right of the hall, then tell him where his book is.',
       'If you have a Namingway Card, a man on the balcony below will rename a character.',

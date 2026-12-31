@@ -1,7 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { ALL_AREAS, ALL_ENTRIES, DISCS, WRITTEN_AREAS, releasedAreas } from '../data';
 import { disc3Areas } from '../data/disc3';
+import { disc4Areas } from '../data/disc4';
 import { validateData } from '../lib/validate';
+import { beforeYouLeave } from '../lib/missables';
+import { shownLocation } from '../lib/spoilers';
 import { AREA_SECTIONS } from '../data/sources';
 import shippedIds from './fixtures/shipped-ids.json';
 import type { Area } from '../types/game';
@@ -126,7 +129,7 @@ describe('validator', () => {
   });
 });
 
-describe('Disc 3 (written, not switched on)', () => {
+describe('Disc 3', () => {
   const entries = disc3Areas.flatMap((a) => a.entries);
   const find = (id: string) => entries.find((e) => e.id === id)!;
   const turnedOn = releasedAreas(DISCS.map((d) => (d.number === 3 ? { ...d, available: true } : d)));
@@ -170,6 +173,76 @@ describe('Disc 3 (written, not switched on)', () => {
 
   it('names the guide section behind every source it cites', () => {
     const missing = disc3Areas.flatMap((a) =>
+      [...new Set(a.entries.flatMap((e) => e.sources))].filter((s) => !AREA_SECTIONS[a.id]?.[s]).map((s) => `${a.id}: ${s}`),
+    );
+    expect(missing).toEqual([]);
+  });
+});
+
+describe('Disc 4', () => {
+  const entries = disc4Areas.flatMap((a) => a.entries);
+  const written = WRITTEN_AREAS.flatMap((a) => a.entries);
+  const find = (id: string) => entries.find((e) => e.id === id)!;
+
+  it('has 11 areas in order, from Black Mage Village to the final battle', () => {
+    expect(disc4Areas).toHaveLength(11);
+    expect(disc4Areas.map((a) => a.order)).toEqual(disc4Areas.map((_, i) => i + 1));
+    expect(disc4Areas[0].id).toBe('black-mage-village-final');
+    expect(disc4Areas.at(-1)!.id).toBe('final-battle');
+  });
+
+  it('stays out of the app until the disc is switched on', () => {
+    const disc = DISCS.find((d) => d.number === 4)!;
+    expect(ALL_AREAS.some((a) => a.disc === 4)).toBe(disc.available);
+  });
+
+  it('has no ATEs', () => {
+    expect(entries.filter((e) => e.category === 'ate')).toEqual([]);
+  });
+
+  it('completes the long quests across all four discs', () => {
+    expect(written.filter((e) => /Stellazzio coin/.test(e.name))).toHaveLength(13);
+    expect(written.filter((e) => /^Stiltzkin.s deal/.test(e.name))).toHaveLength(8);
+    expect(written.filter((e) => /^Dive spot/.test(e.name))).toHaveLength(5);
+    expect(written.filter((e) => /^Friendly Monster/.test(e.name))).toHaveLength(9);
+    expect(written.filter((e) => /^Weapon Shop monster/.test(e.name))).toHaveLength(4);
+    // The fifth crack is Chocobo’s Paradise, which is listed as a place to find.
+    expect(written.filter((e) => /^Mountain crack/.test(e.name))).toHaveLength(4);
+  });
+
+  it('gives the Ribbon only for all eight deals', () => {
+    const deals = written.filter((e) => /^Stiltzkin.s deal/.test(e.name)).map((e) => e.id).sort();
+    expect([...find('d4.alexandria-final.stiltzkin-ribbon').requires!].sort()).toEqual(deals);
+  });
+
+  it('warns about the Lindblum quest before the last dungeon, and again before the one-way gate', () => {
+    const area = (id: string) => disc4Areas.find((a) => a.id === id)!;
+    const ids = (id: string) => beforeYouLeave(area(id), written, {}).important.map((e) => e.id);
+    expect(area('lindblum-final').order).toBeLessThan(area('memoria').order);
+    expect(ids('lindblum-final')).toContain('d4.lindblum-final.nero-start');
+    expect(ids('memoria-gate')).toContain('d4.lindblum-final.nero-finish');
+  });
+
+  it('lists every boss steal in its own area’s warning', () => {
+    for (const a of disc4Areas) {
+      const w = beforeYouLeave(a, written, {});
+      const shown = [...w.critical, ...w.important, ...w.lower].map((e) => e.id);
+      for (const e of a.entries.filter((x) => x.category === 'steal')) expect(shown).toContain(e.id);
+    }
+  });
+
+  it('hides late place names until the area is reached', () => {
+    const state = { furthestAreaIndex: 5, settings: { spoilers: 'safe' as const, hideCompleted: false, dismissedNotices: [] } };
+    for (const id of ['memoria', 'memoria-gate', 'crystal-world']) {
+      const a = disc4Areas.find((x) => x.id === id)!;
+      expect(shownLocation(a, 7, state)).toBe('The Last Dungeon');
+      expect(shownLocation(a, 6, state)).toBe(a.location);
+      expect(shownLocation(a, 7, { ...state, settings: { ...state.settings, spoilers: 'all' } })).toBe(a.location);
+    }
+  });
+
+  it('names the guide section behind every source it cites', () => {
+    const missing = disc4Areas.flatMap((a) =>
       [...new Set(a.entries.flatMap((e) => e.sources))].filter((s) => !AREA_SECTIONS[a.id]?.[s]).map((s) => `${a.id}: ${s}`),
     );
     expect(missing).toEqual([]);

@@ -106,9 +106,11 @@ describe('Before You Leave', () => {
     const w = beforeYouLeave(getArea('burmecia')!, ALL_ENTRIES, {});
     expect(w.critical.map((e) => e.id)).toContain('d1.burmecia.uptown-ground-door');
     expect(w.important.map((e) => e.id)).toEqual(
-      expect.arrayContaining(['d1.burmecia.stiltzkin-333', 'd1.burmecia.kupo-nut-delivery', 'd1.burmecia.cancer-stellazzio']),
+      expect.arrayContaining(['d1.burmecia.stiltzkin-333', 'd1.burmecia.kupo-nut-delivery']),
     );
     // A Potion in a chest is not a headline warning.
     expect(w.lower.map((e) => e.id)).toContain('d1.burmecia.potion-left-house');
+    // The city can be revisited on Disc 4, so the coin there can’t be missed.
+    expect(all(w).map((e) => e.id)).not.toContain('d1.burmecia.cancer-stellazzio');
   });
 });
